@@ -1,0 +1,30 @@
+{
+  "cutoff": "2026-11-16",
+  "result": "passed",
+  "precommit_base": "ec63c993b88f0d2f7a82e430070edb1782a68719",
+  "checks": [
+    "Changed scope restricted to5515",
+    "New JSON parses with unique keys",
+    "New bilingual Markdown decimal parity and local links",
+    "Authored files use LF and no trailing whitespace",
+    "Source SHA256 matches across all current manifests",
+    "Historical payout tax methods and share-basis arithmetic",
+    "Conditional payout is labeled illustration, not adopted forecast",
+    "FVTPL categories, entity clue and H1 plus Q3 equals9M",
+    "All staged blobs byte-identical to working copies; no line-ending conversion",
+    "Staged authored-text whitespace check passed with explicit source HTML/PDF exclusions"
+  ],
+  "source_hash_reference_count": 17,
+  "unique_source_files": 13,
+  "raw_source_whitespace_exception": "Retained source HTML and PDF bytes are immutable. Exclude sources/earnings/*.html and sources/**/*.pdf from authored-text whitespace checks; validate original bytes by SHA-256 instead. The AGM PDF is heuristically classified as text by Git but is a PDF source, not authored text.",
+  "prior_checks": [
+    "python3 scripts/validate_repository.py passed",
+    "python3 /private/tmp/verify-ck-20261116.py passed",
+    "git diff --check passed"
+  ],
+  "limits": [
+    "Q3 full PDF/security P&L not retrieved; exact loss attribution remains Open",
+    "Tax and diluted-share assumptions remain explicit",
+    "No formal forward DPS forecast adopted"
+  ]
+}

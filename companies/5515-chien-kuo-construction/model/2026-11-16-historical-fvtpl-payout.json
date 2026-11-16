@@ -1,0 +1,101 @@
+{
+  "cutoff": "2026-11-16",
+  "units": "TWD million except EPS/DPS and percentage points",
+  "scope": "Fiscal-year 2024 and 2025 earnings and corresponding dividends paid in 2025 and 2026; only FVTPL P&L excluded, not all non-operating items. Cash capital reduction excluded from dividends.",
+  "methods": {
+    "A": "Reported net income minus FVTPL gain * (1 - assumed item tax 20%); retains actual remaining reported tax. This estimates tax on the excluded item only.",
+    "B": "(Reported PBT minus FVTPL gain) * (1 - assumed standardized tax 20%); recalculates the whole residual tax base, consistent in tax convention with the prior FY2026 standardized-tax analysis.",
+    "main_ratio": "Total corresponding ordinary cash dividend / adjusted parent net income. Do not mix annual EPS weighted shares with post-reduction dividend shares."
+  },
+  "years": [
+    {
+      "fiscal_year": 2024,
+      "payment_year": 2025,
+      "reported_PBT": 810.979,
+      "reported_tax": 129.222,
+      "reported_parent_net": 681.757,
+      "reported_EPS": 2.91,
+      "reported_weighted_basic_shares": 234.374,
+      "FVTPL_gain": 279.307,
+      "cash_DPS": 2.15,
+      "cash_dividend_total": 433.44,
+      "dividend_shares": 201.6,
+      "reported_total_payout_pct": 63.57690496760576,
+      "A_adjusted_net": 458.31139999999994,
+      "A_adjusted_EPS": 1.955470316673351,
+      "A_total_payout_pct": 94.57325303276333,
+      "A_naive_DPS_EPS_pct": 109.94797423760353,
+      "B_standardized_net": 425.33760000000007,
+      "B_standardized_weighted_EPS": 1.8147815030677468,
+      "B_dividend_share_equivalent_EPS": 2.109809523809524,
+      "B_total_payout_pct": 101.90493386900192,
+      "B_naive_DPS_EPS_pct": 118.47156235423341,
+      "reported_ETR": 0.15934074741762733,
+      "zero_FVTPL_tax_adjusted_net": 402.44999999999993,
+      "zero_FVTPL_tax_payout_pct": 107.70033544539696
+    },
+    {
+      "fiscal_year": 2025,
+      "payment_year": 2026,
+      "reported_PBT": 1101.785,
+      "reported_tax": 198.143,
+      "reported_parent_net": 903.642,
+      "reported_EPS": 4.48,
+      "reported_weighted_basic_shares": 201.6,
+      "FVTPL_gain": 289.124,
+      "cash_DPS": 3.3,
+      "cash_dividend_total": 665.280277,
+      "dividend_shares": 201.600084,
+      "reported_total_payout_pct": 73.62210665285588,
+      "A_adjusted_net": 672.3428,
+      "A_adjusted_EPS": 3.3350337301587305,
+      "A_total_payout_pct": 98.94956516229517,
+      "A_naive_DPS_EPS_pct": 98.94952396307359,
+      "B_standardized_net": 650.1288000000001,
+      "B_standardized_weighted_EPS": 3.2248452380952384,
+      "B_dividend_share_equivalent_EPS": 3.224843894410282,
+      "B_total_payout_pct": 102.33053465713253,
+      "B_naive_DPS_EPS_pct": 102.33049205019066,
+      "reported_ETR": 0.17983817169411453,
+      "zero_FVTPL_tax_adjusted_net": 614.518,
+      "zero_FVTPL_tax_payout_pct": 108.26050286566054
+    }
+  ],
+  "sources": [
+    {
+      "title": "2026 annual shareholder meeting minutes and FY2025/FY2024 consolidated financial statements",
+      "publisher": "Chien Kuo Construction",
+      "date": "2026-05-29",
+      "accessed": "2026-11-16",
+      "url": "https://www.ckgroup.com.tw/storage/app/uploads/public/6a2/a13/edb/6a2a13edb7ca9515033655.pdf",
+      "path": "sources/earnings/2026-05-29-agm-minutes.pdf",
+      "section": "PDF pp.6-7 appropriation/approval; pp.14-19 income, equity, FVTPL cash-flow adjustment and capital return.",
+      "sha256": "8613d97d8e2097b99cb981a9da3e5036c77fa338865c8502420a2f35a0b78fd0"
+    },
+    {
+      "title": "2025 consolidated financial statements with 2024 comparatives, retained English translation",
+      "publisher": "Chien Kuo Construction",
+      "date": "2026-03-11",
+      "accessed": "2026-11-16",
+      "url": "https://www.ckgroup.com.tw/zh-TW/report.html?type=2",
+      "path": "sources/earnings/2025-chien-kuo-consolidated-financial-report.pdf",
+      "section": "Retained English copy reread locally; issuer listing is an access route, not a claim that the current linked PDF has the same bytes. pp.9-10 PBT/tax/net/EPS; p.42 20% capital reduction; p.44 distributions; p.46 FVTPL; p.48 tax reconciliation; p.51 weighted shares.",
+      "sha256": "629a1ae89e62a1a28d4ae985d0da6b8414996c85cae106997483aacbd933d76e"
+    },
+    {
+      "title": "Issuer dividend and shareholder information",
+      "publisher": "Chien Kuo Construction",
+      "date": "current page accessed 2026-11-16",
+      "accessed": "2026-11-16",
+      "url": "https://www.ckgroup.com.tw/zh-TW/shareholder.html",
+      "section": "2024 earnings: DPS2.15 paid2025-07-31; 2025 earnings: DPS3.30 paid2026-07-23."
+    }
+  ],
+  "limitations": [
+    "Item-specific FVTPL tax is not disclosed; 20% is an analytical assumption, not verified actual attribution.",
+    "Methods exclude FVTPL only; interest, dividends, FX and other items remain.",
+    "Ratios near or above 100% of an adjusted denominator do not establish that individual dividend dollars came from FVTPL, or a fixed future payout rule.",
+    "2024 cash capital reduction 504.000m is returned capital, not ordinary cash dividend; 2024 weighted EPS shares 234.374m differ from subsequent dividend shares about 201.600m.",
+    "FY2025 total dividend uses exact AGM appropriation 665.280277m; annual statement comparative FY2024 total is rounded to 433.440m."
+  ]
+}

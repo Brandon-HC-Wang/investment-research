@@ -1,5 +1,7 @@
 # Research Notes
 
+> Current view: [2026-11-16 core EPS reassessment](model/2026-11-16-core-eps-refresh.md). Earlier estimates below are historical; the latest dated update controls.
+
 ## 2026-09-09 — Recent project starts
 
 - **Type:** Fact.
@@ -48,3 +50,15 @@
 - **Current implication:** The evidence-availability gap recorded on 2026-09-09 is resolved. August slowed from July, but the TWD 8.1 billion base case needs TWD 686 million monthly during September–December, close to both the January–August and July–August run rates. No revenue or EPS scenario changed.
 - **Next verification:** Compare September revenue with the TWD 561 million, TWD 686 million, and TWD 786 million monthly run rates required by the downside, base, and upside cases; validate margin only from the Q3 filing.
 - **Promotion target:** Promoted to `02_financials.md`, `03_growth_drivers.md`, and `04_eps_model.md` on 2026-09-10.
+
+## 2026-11-16 — Current core earnings reassessment
+
+FVTPL profit is not automatically barred from cash or stock dividends. Legal earnings, sustainable adjusted earnings and parent liquidity are different measures. FVOCI is outside net income and must not be deducted again. Q3 source is primary inline XBRL with an embedded unmodified review report; the PDF listing and issuer download page did not supply a full Q3 PDF. Preserve the retrieved bytes and do not label September public-price marks as realized quarter-end attribution. [2026-11-16 core EPS reassessment](model/2026-11-16-core-eps-refresh.md).
+
+## 2026-11-16 — Prioritized negative signals
+
+Observed:slight Q3 negative CFO/faster net AR growth, Q3 FVTPL loss69.844m, and slower revenue growth (Q3+6.74%, October+11.29% recovery). Not observed:Q3 margin/order collapse or newly impaired receivables. Old Wei-Wu-Ying litigation is unresolved, not a new loss event. Re-downloaded Q3 bytes match existing primary evidence; issuer news page is stale and daily announcement coverage is limited. [Dated risk assessment](reports/2026-11-16-negative-signals.md); no EPS/DPS upgrade or downgrade.
+
+## 2026-11-16 — FVTPL is not synonymous with Taiwan equities
+
+The H1 portfolio is83.55% fund certificates with domestic money-market and overseas exposures; only9.73% is classified listed/OTC/emerging shares. Fund accounting category is not look-through geography. The two largest negative names in the historical September14 fixed-holdings sample were AuthenX/泰宗, but current Q3 security loss attribution remains unknown. Do not promote the old sample into a verified explanation of the69.844m loss. [Portfolio evidence and limits](reports/2026-11-16-fvtpl-exposure-attribution.md).

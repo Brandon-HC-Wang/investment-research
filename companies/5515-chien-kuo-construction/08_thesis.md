@@ -1,6 +1,8 @@
 # Investment Thesis
 
-> Current dated supplement: [2026-10-12](model/2026-10-12-dividend-enrichment.md). Older dated sections below remain historical.
+> Current view: [2026-11-16 core EPS reassessment](model/2026-11-16-core-eps-refresh.md). Earlier estimates below are historical; the latest dated update controls.
+
+> Prior dated supplement: [2026-10-12](model/2026-10-12-dividend-enrichment.md). Older dated sections below remain historical.
 
 This is a research thesis, not a buy, sell, or hold recommendation.
 
@@ -79,3 +81,23 @@ The [2026-09-15 refresh](sources/market_data/2026-09-15-q3-fvtpl-mark.md), using
 ## 2026-10-12 — Eight-company dividend enrichment
 
 FY2026E normalized diluted EPS 3.97; FY2027E/FY2028E 4.13/4.37. Estimated 2027 ordinary cash DPS 3.55-4.72, point 4.33, downside 1.81. This adds testable cash allocation, not greater thesis confidence. Reject the dividend path when actual collections/remittances or funding/reserves fail its explicit budget; rebuild after board decisions. Portfolio profit/NCI reconciliation, capital-call schedule and parent equity total discrepancy. [dated EPS/dividend/cash supplement](model/2026-10-12-dividend-enrichment.md).
+
+## 2026-11-16 — Current core earnings reassessment
+
+The construction outlook strengthens on higher margin and replacement awards; sustainable earnings still differ materially from reported earnings. Current FY2026 normalized base is basic5.11/diluted proxy5.08, versus construction-only4.68 and reported zero-new-Q4-mark8.73. The October normalized diluted3.97 is superseded;2027/2028 and dividend paths are historical pending a fresh bridge. August backlog59.0bn supports future activity but not a fixed annual EPS. Principal core risks are cost/estimate-driven margin reversal and execution/collection delays; portfolio losses add headline volatility. Q3 CFO−7.072m despite strong operating profit makes collections a decisive next check. Confidence remains medium overall, medium-low for exact Q4 tax/margin and future dividend capacity. Confirm Q4 revenue2200m,GM21%,opex145m and receivable recovery; repeated project losses or major cancellation reject the sustained-profit case. No new quality score or trade view is asserted. [2026-11-16 core EPS reassessment](model/2026-11-16-core-eps-refresh.md).
+
+## 2026-11-16 — Historical payout implication
+
+Corresponding FY2024/FY2025 ordinary dividends were near FVTPL-excluded annual earnings under stated tax assumptions:101.90%/102.33% using whole-base20% tax, or94.57%/98.95% using actual net less an assumed after-tax FVTPL contribution. This describes historical capital allocation, not proof that FVTPL is legally quarantined or a fixed future distribution rule. The2024 reduction requires aggregate amounts for a comparable payout ratio. Keep the construction outlook and current2026 EPS unchanged; future cash/reserve/project-funding tests remain necessary. [Evidence and caveats](model/2026-11-16-historical-fvtpl-payout.md).
+
+## 2026-11-16 — Dividend continuation interpretation
+
+A2027 cash dividend around5 on realized FY2026 core EPS around5.1 is a historically motivated conditional illustration, not a verified near100% payout policy or a dividend floor. The normalized numerator is analyst-defined, and operating achievement alone does not establish parent cash allocation. Keep the EPS outlook unchanged and Q-2026-006 Open; no formal DPS upgrade follows. [Conditions and arithmetic](model/2026-11-16-payout-continuation-sensitivity.json).
+
+## 2026-11-16 — Negative-signal assessment
+
+Current adverse evidence centers on collection/working-capital timing and portfolio volatility, with slower revenue growth. Q3 margins/operating profit and the prior award/backlog update remain supportive. Aging does not establish newly deteriorating receivable credit, and9M cash conversion is stronger against normalized than reported profit. Keep core basic EPS base5.11/diluted proxy5.08 and cash DPS around5 only as a conditional illustration; prioritize Q4 collections and project funding before treating near-full payout as reliable. [Ranked evidence, limits and rejection signals](reports/2026-11-16-negative-signals.md).
+
+## 2026-11-16 — Treasury exposure qualification
+
+The large FVTPL balance should not be described as an all-Taiwan-equity bet: complete retrieved H1 categories are fund-heavy and contain overseas exposures. A smaller equity/VC bucket can nevertheless drive headline volatility. Exact Q3 security attribution and current country weights remain unverified; the September historical mark is not actual quarter-end P&L. No change to current core EPS or conditional payout judgment. [Evidence](reports/2026-11-16-fvtpl-exposure-attribution.md).

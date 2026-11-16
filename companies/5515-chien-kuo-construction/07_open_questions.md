@@ -78,3 +78,41 @@ The [2026-09-15 refresh](sources/market_data/2026-09-15-q3-fvtpl-mark.md), using
 - **Resolution method:** Reconcile Q3 parent/consolidated filings, cash classifications, payment timing and board distributions against [dated EPS/dividend/cash supplement](model/2026-10-12-dividend-enrichment.md).
 - **Thesis effect:** Until confirmed, forward yield is conditional, not a verified income floor.
 - **History:** 2026-10-12 — Opened; retaining parent PDFs resolves source access, not future distributable cash.
+
+## 2026-11-16 — Appended status events
+
+- **Q-2026-001 — Open:** Q3 GM23.43% and9M20.72% support margin persistence, but project mix/catch-up revisions remain unknown. Obtain Q4 and a project margin bridge; do not treat a treasury credit reversal as a construction margin explanation.
+- **Q-2026-002 — Open:** Jan–Aug awards15.1bn and August unrecognized revenue59.0bn materially ease the old replacement concern. Tax/JV/cancellation/contract-change reconciliation and September RPO remain missing. Get a comparable quarterly roll-forward before resolving the original question about acceptable-margin replacement.
+- **Q-2026-003 — Open:** Actual Q3 FVTPL−69.844m /9M+654.304m supersede September marks for actual reported totals. Security-level P&L, turnover, tax and risk limits remain unresolved; this does not validate the old holdings assumptions.
+- **Q-2026-004 — Open:** September cash2823.444m/FVTPL5011.012m and guarantees7382.943m establish size, not excess liquidity. Q3 CFO−7.072m and advances-supported9M cash require a funding stress test.
+- **Q-2026-005 — Open:** Q3 retains claim96.724m and states outcome cannot be estimated. No assumed gain or loss reversal.
+- **Q-2026-006 — Open:** NCI is zero in actual9M consolidated results; future parent distribution capacity, capital calls and the old parent-equity discrepancy are unresolved. No renewed DPS endorsement.
+
+### Q-2026-007 — Normalized tax and diluted denominator
+
+- **Opened/status:** 2026-11-16 — Open.
+- **Question:** What are the item-specific core/investment taxes and exact Q3 employee-remuneration dilution, and what changes at year end?
+- **EPS materiality:** Standardized20% tax versus actual-tax addbacks differs by0.449/share for9M; base FY tax18%–22% gives5.24–4.98. The202.9m diluted denominator is only a proxy.
+- **Resolution method:** Obtain complete tax/EPS notes and FY employee-remuneration allocation; reconcile amounts to actual9M PBT1743.635, tax258.228 and diluted EPS7.32. Do not infer exact weighted shares from rounded EPS.
+- **Thesis effect:** Affects precision, not evidence that construction profit improved. [Current model](model/2026-11-16-core-eps-refresh.md).
+
+## 2026-11-16 — Historical payout follow-up
+
+**Q-2026-007 — Open:**Audited FY2025 tax note p.48 discloses total tax reconciliation, including26.178m substantive-investment refund, but not tax attributable to the279.307/289.124m FY2024/FY2025 FVTPL gains. [Historical calculation](model/2026-11-16-historical-fvtpl-payout.md) explicitly separates20% item-tax subtraction and20% whole-base retaxing. Resolve only with item/jurisdiction tax attribution; do not use group ETR as an exact FVTPL rate. FY2024 basic weighted shares234.374m and FY2025 201.600m are verified historical denominators; Q3 denominator remains open. **Q-2026-006 — Open:**Historical payout near adjusted earnings does not verify future parent cash or board payout policy.
+
+## 2026-11-16 — Payout continuation evidence gate
+
+**Q-2026-006 — Open:**Near100% of analyst-adjusted profit is a continuation hypothesis, not a verified board rule. The100% illustration maps basic EPS5.11 to cash DPS5.11 (about1030.444m total) only after actual FY2026 profit, parent reserve/distributable-earnings reconciliation, project funding and cash availability, share basis and cash/stock allocation are established. Resolve against2027 board/AGM appropriation and funding disclosure; two historical observations cannot establish the future policy. [Conditional arithmetic](model/2026-11-16-payout-continuation-sensitivity.json).
+
+## 2026-11-16 — Negative-signal evidence events
+
+- **Q-2026-004 / Q-2026-006 — Open:**Working-capital occupation is the priority, but9M CFO/core-net91.60% and aging qualification prevent treating it as a proven cash crisis. Q4 collections, subsequent aging, project liquidity and parent allocation remain the resolution path.
+- **Q-2026-003 — Open:**Actual Q3 FVTPL loss69.844m establishes volatility;9M gain654.304m and pool5011.012m do not eliminate future loss risk. Separate core EPS from cash/retained-earnings effects.
+- **Q-2026-001 — Open:**Q3 GM23.43% is positive evidence; lack of a project cost/mix bridge is a risk, not proof of current margin deterioration.
+- **Q-2026-005 — Open:**Q3 retains Wei-Wu-Ying claim96.724m with unknown outcome; no newly verified adverse judgment in this check.
+
+[Primary evidence and monitoring triggers](reports/2026-11-16-negative-signals.md). FY2026 core EPS base5.11 unchanged.
+
+## 2026-11-16 — Q-2026-003 attribution boundary
+
+**Status:Open.** H1 category/name evidence establishes mixed fund/equity/private exposure, not the current September weights. The latest Q3 inline filing verifies total5011.012m and loss69.844m but no retrieved security-level P&L. Combined Taiwan VC disclosed net-income difference−79.705m is not FVTPL P&L and has a September merger caveat. Historical AuthenX/泰宗 price-mark losses are not actual Q3 attributions. Obtain September holdings, transactions, distributions, security P&L and tax; preserve prior source marks unchanged. [Detailed evidence](reports/2026-11-16-fvtpl-exposure-attribution.md).

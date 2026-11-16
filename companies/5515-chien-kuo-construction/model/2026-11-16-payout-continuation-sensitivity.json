@@ -1,0 +1,33 @@
+{
+  "cutoff": "2026-11-16",
+  "type": "conditional payout illustration, not an adopted DPS forecast",
+  "fiscal_earnings_year": 2026,
+  "illustrative_dividend_year": 2027,
+  "currency": "TWD",
+  "basic_EPS_input": 5.111327235359683,
+  "share_basis_million": 201.600084,
+  "scenarios": [
+    {
+      "payout_of_analyst_normalized_earnings": 1,
+      "cash_DPS_if_all_conditions_hold": 5.111327235359683,
+      "cash_required_million": 1030.444
+    },
+    {
+      "payout_of_analyst_normalized_earnings": 0.9,
+      "cash_DPS_if_all_conditions_hold": 4.600194511823715,
+      "cash_required_million": 927.3996
+    }
+  ],
+  "conditions": [
+    "FY2026 modeled core profit is realized",
+    "Parent legally available earnings, reserves and usable cash support the distribution after project funding",
+    "No share-base change or cash/stock mix change",
+    "Board and shareholder process adopts comparable capital allocation"
+  ],
+  "interpretation": "Two-year ex-post adjusted payout near 100% is consistent with, but does not identify, a policy targeting 100% of analyst-defined normalized earnings. A reported-profit allocation could also explain the observations. FVTPL-only historical adjustment differs from multi-item FY2026 normalization.",
+  "source_records": [
+    "2026-11-16-core-eps-refresh.json",
+    "2026-11-16-historical-fvtpl-payout.json"
+  ],
+  "probabilities": null
+}

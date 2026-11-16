@@ -1,5 +1,7 @@
 # Timeline
 
+> Current view: [2026-11-16 core EPS reassessment](model/2026-11-16-core-eps-refresh.md). Earlier estimates below are historical; the latest dated update controls.
+
 - **2026-03-11 — New Taipei industrial-park land transferred:** Chien Kuo completed title transfer and later reported TWD 110.9 million disposal gain plus TWD 16.6 million compensation income. **Analytical impact:** non-recurring gains increased H1 reported EPS and are excluded from normalized EPS. **Records updated:** `02_financials.md`, `04_eps_model.md`. **Confidence:** high; reviewed filing.
 - **2026-05-20 — Investor conference:** Management reported 19 active projects, TWD 69.3 billion contracted value, TWD 48.1 billion unrealized revenue at April, and TWD 1.8 billion January–April new awards. **Analytical impact:** strong activity visibility but partial-period book-to-bill below 1.0 raised the replacement-award question. **Records updated:** `01_business.md`, `03_growth_drivers.md`, `07_open_questions.md`. **Confidence:** high for reported figures; medium for forward interpretation.
 - **2026-06-30 — H1 reporting cutoff:** Remaining performance obligations were TWD 46.52 billion; H1 revenue was TWD 4.02 billion, operating profit TWD 505.0 million, and basic EPS TWD 6.08. **Analytical impact:** operating improvement is real, but fair-value and disposal gains supplied most of the EPS increase. **Records updated:** `02_financials.md`, `04_eps_model.md`, `08_thesis.md`. **Confidence:** high for facts, medium for normalization.
@@ -16,3 +18,19 @@ The [2026-09-15 refresh](sources/market_data/2026-09-15-q3-fvtpl-mark.md), using
 ## 2026-10-12 — Eight-company dividend enrichment
 
 2026-10-12: eight-company enrichment completed as conditional estimates; primary parent filings retained, three-year distributions separated from forward cash assumptions. FY2026E normalized diluted EPS 3.97; FY2027E/FY2028E 4.13/4.37. Estimated 2027 ordinary cash DPS 3.55-4.72, point 4.33, downside 1.81. Next evidence gate: Q3 2026 filing and actual parent funding/remittance announcements; see [dated EPS/dividend/cash supplement](model/2026-10-12-dividend-enrichment.md).
+
+## 2026-11-16 — Current core earnings reassessment
+
+- 2026-07 — Fuxing Social Housing Area2 contract awarded,14.3bn including tax, disclosed in September presentation.
+- 2026-08-31 — Presentation cutoff:19projects,82.9bn total contracts,59.0bn unrecognized revenue,15.1bn Jan–Aug awards.
+- 2026-09-23 — Second investor conference supplied the updated activity/award evidence (IR pp.4,7-9).
+- 2026-11-13 — Board/review date of Q3 MOPS filing:9M basic EPS7.37; quarterly FVTPL loss69.844m despite operating profit358.259m.
+- 2026-11-16 — Reconciled Q3 inline XBRL, October revenue and core-tax bridge; adopted FY2026 normalized basic4.73/5.11/5.50 and diluted proxy4.70/5.08/5.46. Prior forward dividends not re-endorsed. [2026-11-16 core EPS reassessment](model/2026-11-16-core-eps-refresh.md).
+
+## 2026-11-16 — Historical distribution evidence
+
+Reconciled FY2024/FY2025 FVTPL gains and corresponding2025/2026 cash dividends. The2024-08-26 cash-reduction reference date explains unequal EPS/dividend share bases;2025-06-13 and2026-05-29 meetings approved the corresponding appropriations. Added [tax-method and aggregate-payout comparison](model/2026-11-16-historical-fvtpl-payout.md), preserving earlier estimates and2026 scenarios.
+
+## 2026-11-16 — Risk-prioritization follow-up
+
+Rechecked Q3 primary filing and official October revenue, reconciled AR aging/allowance FX, and separated observed cash/portfolio/growth warnings from unconfirmed margin and legacy litigation risks. Added [risk report](reports/2026-11-16-negative-signals.md); existing earnings and conditional payout assumptions retained.

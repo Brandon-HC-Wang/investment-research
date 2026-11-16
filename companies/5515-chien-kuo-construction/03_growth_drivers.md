@@ -1,5 +1,7 @@
 # Growth Drivers
 
+> Current view: [2026-11-16 core EPS reassessment](model/2026-11-16-core-eps-refresh.md). Earlier estimates below are historical; the latest dated update controls.
+
 ## Driver map
 
 | Driver | Mechanism | Indicator | Margin effect | Confidence |
@@ -45,3 +47,7 @@ The May presentation reported only TWD 1.8 billion of new awards during January�
 ## 2026-10-12 — Eight-company dividend enrichment
 
 Sector driver cases and FY2026-FY2028 replacement sensitivities are now quantified in [dated EPS/dividend/cash supplement](model/2026-10-12-dividend-enrichment.md). They remain analyst estimates; monthly revenue cannot establish product/store/project margins or parent collections. Portfolio profit/NCI reconciliation, capital-call schedule and parent equity total discrepancy.
+
+## 2026-11-16 — Current core earnings reassessment
+
+IR pp.4,7-9 materially ease the old replacement warning: January–August awards15.1bn and August unrecognized revenue59.0bn; the July Fuxing award14.3bn includes tax and is already in those totals. Do not add it twice or treat the backlog/revenue ratio as an annual recognition schedule. No exact tax/JV-adjusted book-to-bill or September RPO bridge is verified. October revenue759.369m (+11.29%) and January–October6797.397m (+18.76%) support FY2026 revenue scenarios8038.028/8238.028/8438.028m. Margin, subcontractor costs and collections determine whether backlog becomes sustainable profit. See [2026-11-16 core EPS reassessment](model/2026-11-16-core-eps-refresh.md).

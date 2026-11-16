@@ -1,5 +1,7 @@
 # 商業模式
 
+> 目前觀點：[2026-11-16 核心 EPS 重估](model/2026-11-16-core-eps-refresh.md)。下方較早估計為歷史，以最新日期更新為準。
+
 <!-- 衍生繁體中文閱讀版；英文原檔 `01_business.md` 是唯一 canonical source。若內容衝突，以英文版為準。 -->
 
 ## 目前理解
@@ -32,3 +34,7 @@
 
 - *2026 Q1 Investor Conference Presentation*, Chien Kuo Construction Co., 2026-05-20, pp. 3–16, <https://mopsov.twse.com.tw/nas/STR/551520260519M001.pdf>, accessed 2026-09-09.
 - *2026 Q2 Consolidated Financial Statements*, Chien Kuo Construction Co., approved 2026-08-12, pp. 4–8, 14, 22, 25–27, <https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=5515&year=115&seamon=2&mtype=A&dtype=AI1>, accessed 2026-09-09.
+
+## 2026-11-16 — 目前核心獲利重估
+
+商業模式仍為工程執行，另有金融投資部位。9 月 23 日簡報揭露 8 月底 19 案、總承攬 82.9bn、未實現收入 59.0bn。資格與協調支持承攬能力，接單增加本身不能證明持久毛利優勢。目前觀點見 [2026-11-16 核心 EPS 重估](model/2026-11-16-core-eps-refresh.md)。

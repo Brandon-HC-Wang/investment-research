@@ -1,6 +1,8 @@
 # Valuation
 
-> Current dated supplement: [2026-10-12](model/2026-10-12-dividend-enrichment.md). Older dated sections below remain historical.
+> Current view: [2026-11-16 core EPS reassessment](model/2026-11-16-core-eps-refresh.md). Earlier estimates below are historical; the latest dated update controls.
+
+> Prior dated supplement: [2026-10-12](model/2026-10-12-dividend-enrichment.md). Older dated sections below remain historical.
 
 ## Valuation context
 
@@ -40,3 +42,7 @@ A 1-point gross-margin change alters normalized EPS by about TWD 0.32 at TWD 8 b
 ## 2026-10-12 — Eight-company dividend enrichment
 
 Use the normalized EPS and share bridge in [dated EPS/dividend/cash supplement](model/2026-10-12-dividend-enrichment.md) for current forward comparisons; earlier dated valuations remain historical. FY2026E normalized diluted EPS 3.97; FY2027E/FY2028E 4.13/4.37. Estimated 2027 ordinary cash DPS 3.55-4.72, point 4.33, downside 1.81. Preserve the sector method and cyclical/recognition discount; do not capitalize selected gains or treat the cash estimate as a valuation floor. No new target price is adopted.
+
+## 2026-11-16 — Current core earnings reassessment
+
+Use the current normalized base basic5.11/diluted proxy5.08, or construction-only4.68 when independently valuing excess financial assets. A P/E on earnings including recurring treasury income plus the full investment pool double counts income/assets; project advances and bonding needs prevent assuming all assets are excess. Historical price/multiples and the October DPS model are not refreshed or endorsed. No current market valuation, target price or forward dividend floor is established. [2026-11-16 core EPS reassessment](model/2026-11-16-core-eps-refresh.md).

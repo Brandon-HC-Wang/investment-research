@@ -1,0 +1,90 @@
+{
+  "cutoff": "2026-11-16",
+  "units": "TWD million, except EPS and percentage points",
+  "facts_and_calculations": {
+    "Q3_CFO": -7.072000000000003,
+    "Q3_AR_increase": 219.87999999999988,
+    "Sep_AR_net": 1024.966,
+    "Sep_AR_prior_year": 773.117,
+    "Sep_AR_year_end_prior": 534.735,
+    "AR_YoY_pct": 32.575793831981436,
+    "9M_sales_YoY_pct": 19.76623674926028,
+    "9M_CFO": 693.27,
+    "9M_CFO_prior": 667.082,
+    "9M_CFO_YoY_pct": 3.9257542550990676,
+    "9M_CFO_to_reported_net_pct": 46.67205688407285,
+    "9M_CFO_to_normalized_net_pct": 91.60011838635174,
+    "9M_contract_liability_increase": 639.633,
+    "Sep_AR_not_due": 1024.966,
+    "Sep_AR_over_361days": 32.51,
+    "Prior_Dec_AR_over_361days": 30.784,
+    "Sep_AR_loss_allowance": 32.51,
+    "9M_AR_new_impairment": 0,
+    "9M_allowance_FX_change": 1.726,
+    "Q3_FVTPL_loss": 69.844,
+    "Sep_FVTPL_assets": 5011.012,
+    "Q3_sales_YoY_pct": 6.739020082699687,
+    "H1_sales_YoY_pct": 27.58662502448155,
+    "Oct_sales_YoY_pct": 11.287642082925428,
+    "Jan_Oct_sales_YoY_pct": 18.755493452930967,
+    "Q3_operating_profit_YoY_pct": 32.53781811051877,
+    "Q3_GM_pct": 23.428250984456266,
+    "Sep_performance_guarantees": 7382.943,
+    "WeiWuYing_claim": 96.724,
+    "Q4_GM_21_to19_EPS_delta": -0.17460310185188208
+  },
+  "source_manifest": [
+    {
+      "path": "sources/earnings/2026Q3-mops-ixbrl.html",
+      "title": "2026 Q3 consolidated inline XBRL",
+      "publisher": "Chien Kuo / MOPS",
+      "date": "2026-11-13",
+      "accessed": "2026-11-16",
+      "url": "https://mopsov.twse.com.tw/server-java/t164sb01?step=1&CO_ID=5515&SYEAR=2026&SSEASON=3&REPORT_ID=C",
+      "section": "Balance sheet, income, cash flows, receivables/aging/allowance roll-forward, non-operating income and commitments; fresh download byte-identical to retained source.",
+      "sha256": "64db7f8b663cf34797d3100c5b3a7bc751ec0b2a3789b078300d206dc9b57464"
+    },
+    {
+      "path": "sources/earnings/2026Q2-chien-kuo-consolidated-financial-report.pdf",
+      "title": "2026 H1 consolidated financial report",
+      "publisher": "Chien Kuo",
+      "date": "2026-08-12",
+      "accessed": "2026-11-16",
+      "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=5515&year=115&seamon=2&mtype=A&dtype=AI1",
+      "section": "pp.4,8; retained quarter-end balances and H1 CFO used for Q3 differences.",
+      "sha256": "3098223539189553d254bd64feef6177340c229593d452ee8ab401a6031b018b"
+    },
+    {
+      "path": "sources/monthly_revenue/2026-11-16-risk-check-twse-revenue.json",
+      "title": "Listed-company October revenue",
+      "publisher": "TWSE",
+      "date": "1151115",
+      "accessed": "2026-11-16",
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+      "section": "5515 row; original full endpoint bytes retained.",
+      "sha256": "6be6ceb15a3889951c3775be1c5d3a7dbef12d010955a92c17df814274273c88"
+    },
+    {
+      "path": "sources/news/2026-11-16-twse-daily-announcements.json",
+      "title": "Listed-company daily material announcements",
+      "publisher": "TWSE",
+      "date": "2026-11-16",
+      "accessed": "2026-11-16",
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+      "section": "Daily endpoint only, not a historical archive or proof of absence of adverse events.",
+      "sha256": "07970f5db6f366e4f5a64bc71c08db8ec8a057b949990122a6654ccd84914cd9"
+    }
+  ],
+  "classification": {
+    "observed": "Q3 slight negative CFO and faster receivable growth; Q3 FVTPL loss; slower revenue growth with October recovery.",
+    "unconfirmed_risks": "Gross-margin reversion, project funding pressure on dividends; a full core payout is unverified.",
+    "legacy": "Wei-Wu-Ying dispute remains unresolved, not newly arisen this quarter."
+  },
+  "current_EPS_decision": "No new earnings evidence relative to same-day model: FY2026 basic core base5.11 unchanged; no formal DPS forecast adopted.",
+  "coverage_limits": [
+    "Q3 is fresh primary evidence; issuer important-news page lags to October29 despite Q3 filing approved November13.",
+    "Searches of company/ticker, November financial news, investments, safety/stop-work and litigation did not establish a new material company-specific operating shock; this is not an exhaustive litigation, safety or regulatory audit.",
+    "Secondary penalty aggregations contain older/small items; no unverified penalty narrative is promoted into a current EPS claim.",
+    "The inline XBRL aggregate tag TotalPastDueButNotImpaired is attached to the gross aging total; use visible row labels, not the tag name, to classify overdue receivables."
+  ]
+}

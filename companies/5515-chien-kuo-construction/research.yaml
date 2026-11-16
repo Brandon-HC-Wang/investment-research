@@ -1,11 +1,14 @@
 priority: 2
 confidence: medium
-next_review: 2026-11-16
-last_thesis_update: 2026-10-12
+next_review: 2026-12-10
+last_thesis_update: 2026-11-16
 watch_items:
-  - Conditional 2027 cash dividend and parent funding bridge; 2026-10-12 enrichment
+  - FY2026 normalized basic EPS base 5.11 and diluted proxy 5.08; 2026-11-16 refresh
+  - Parent funding and reserves; old forward DPS remains historical, not re-endorsed
+  - Near-100-percent core payout is a conditional illustration, pending 2027 allocation
   - Remaining performance obligations, new awards, and book-to-bill
   - Construction gross margin and loss-making contract provisions
-  - FVTPL portfolio gains or losses and portfolio composition
+  - FVTPL Q3 security attribution and September holdings; H1 fund-heavy mix is not current weights
   - Contract assets, contract liabilities, receivables, and operating cash conversion
+  - Q4 collections after slight negative Q3 CFO; aging shows no new AR impairment
 research_status: active_research

@@ -1,0 +1,23 @@
+{
+  "cutoff": "2026-11-16",
+  "result": "passed",
+  "checks": [
+    "Tagged Q3 facts and exclusion signs/contexts reconcile to model",
+    "TWSE income and monthly data reconcile",
+    "Core, pure-construction, reported and dilution scenario arithmetic",
+    "Retained-source SHA-256 hashes",
+    "English/Traditional Chinese new report and snapshot decimal parity",
+    "Historical prose preserved in order; navigation labels updated only",
+    "Local Markdown links exist"
+  ],
+  "limitations": [
+    "Exact item-specific tax and Q3 diluted share count unverified",
+    "No full Q3 PDF obtained; primary inline XBRL used",
+    "No parent distributable-cash or new forward-DPS verification"
+  ],
+  "normalized_basic_EPS": [
+    4.734343265452211,
+    5.111327235359683,
+    5.500215962211603
+  ]
+}

@@ -68,3 +68,26 @@ The [2026-09-15 refresh](sources/market_data/2026-09-15-q3-fvtpl-mark.md), using
 - **Expected window:** Q3 2026 disclosures through 2027 H1.
 - **Model effect:** FY2026E normalized diluted EPS 3.97; FY2027E/FY2028E 4.13/4.37. Estimated 2027 ordinary cash DPS 3.55-4.72, point 4.33, downside 1.81.
 - **History:** 2026-10-12 — Opened; projections are not verified distributable earnings.
+
+## 2026-11-16 — Appended assumption events
+
+- **A-2026-001 — Open; confidence75%:**9M GM20.72% and Q323.43% strengthen the at-least17% FY margin case. Keep Open until Q4 and absence of material construction reversals are verified. Model effect: baseQ4 GM21%; confirmation Q4≥19% with a credible cost/mix bridge; rejection adverse project catch-ups. Window FY2026 filing.
+- **A-2026-002 — Open; confidence85%:**Jan–Oct revenue6797.397m supports the prior7.6–8.5bn band; current scenarios8.038–8.438bn. Timing remains a risk. Confirm actual November–December execution by FY2026 filing; reject a material project delay. Model effect: base Q4 revenue2200m.
+- **A-2026-003 — Open; confidence70%:**15.1bn Jan–Aug awards/59.0bn August unrecognized revenue improve replacement evidence, but do not verify a fully reconciled rolling12-month book-to-bill or margins. Confirm comparable awards/backlog bridge by2027H1; reject material cancellations or loss-making award terms.
+- **A-2026-004 — Open; confidence40%:**Actual Q3 FVTPL−69.844m lies within the old H2±200m device; Q4 is unknown and the device is not a confidence interval. September mark hypotheses are superseded only for actual Q3 totals; zero new Q4 marks is a bridge assumption, not a return forecast. Confirm against FY notes.
+- **A-2026-005 — Open; confidence55% for current FY2026 EPS,30% for cash capacity:**Supersede old FY2026 normalized diluted3.97 with proxy5.08. Prior2027/2028 and2027 DPS paths remain historical, not refreshed. Actual9M NCI is zero; cash/remittance and parent-equity gaps persist.
+
+### A-2026-006 — FY2026 normalized earnings bridge
+
+- **Opened/status/confidence:**2026-11-16 — Open;60%.
+- **Claim/mechanism:**Actual9M normalized PBT946.055m plus Q4 revenue2200m,GM21%,opex145m and recurring net nonop25m produces core FY basic EPS5.11 at20% tax,201.600084m shares,zero NCI. A202.9m diluted proxy gives5.08.
+- **Supporting evidence:**Q3 GM23.43%,October revenue759.369m,August backlog59.0bn and9M operating profit863.234m; [primary source/model](model/2026-11-16-core-eps-refresh.md).
+- **Contradicting/missing evidence:**No contract-level margin/cost-revision bridge or exact core tax; Q3 CFO−7.072m; precise diluted shares unknown.
+- **Confirmation:**Q4 recognition, margins, expense and tax fall near the base inputs without material nonrecurring operating uplift.
+- **Rejection:**Project delay/loss, GM<19% without credible mix explanation or adverse tax/dilution departures; downside is not a floor.
+- **Time window/model effect:**FY2026 results, expected2027Q1; current basic range4.73–5.50, diluted proxy4.70–5.46; construction-only base4.68. No assumed DPS.
+- **History:**2026-11-16 — Opened at60%; source facts do not verify forecast outcomes.
+
+## 2026-11-16 — A-2026-005 payout-continuation clarification
+
+**A-2026-005 — Open:**Cash-capacity confidence remains30%; no new probability for a100% payout is assigned. Near-full core cash payout is illustrated conditionally, not adopted as the model's payout assumption. Confirm actual parent funding and2027 board allocation; reject the illustration's cash requirement if reserves, project funding, losses or cash/stock allocation prevent it. Current FY2026 EPS confidence and inputs remain unchanged.

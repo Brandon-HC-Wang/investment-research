@@ -1,6 +1,8 @@
 # EPS Model
 
-> Current dated supplement: [2026-10-12](model/2026-10-12-dividend-enrichment.md). Older dated sections below remain historical.
+> Current view: [2026-11-16 core EPS reassessment](model/2026-11-16-core-eps-refresh.md). Earlier estimates below are historical; the latest dated update controls.
+
+> Prior dated supplement: [2026-10-12](model/2026-10-12-dividend-enrichment.md). Older dated sections below remain historical.
 
 ## Model status
 
@@ -79,3 +81,17 @@ The [2026-09-15 refresh](sources/market_data/2026-09-15-q3-fvtpl-mark.md), using
 ## 2026-10-12 — Eight-company dividend enrichment
 
 Current task estimates: FY2026E normalized diluted EPS 3.97; FY2027E/FY2028E 4.13/4.37. Estimated 2027 ordinary cash DPS 3.55-4.72, point 4.33, downside 1.81. Core H1 proxy removes FVTPL 724.148, disposal 111.000 and compensation reversal 16.600 from H1 group pretax 1407.063, then applies estimated 20% tax and zero NCI. Reported-style FY2026 retains actual H1 parent profit plus H2 core, with no forecast additional portfolio gain. Actual portfolio and NCI attribution remains unverified. [dated EPS/dividend/cash supplement](model/2026-10-12-dividend-enrichment.md) contains the reproducible drivers, tax/NCI/share bridges and cash budgets. Earlier points remain historical and are superseded for this task; the underlying reported model for Crete/Capital/Lang is retained as the baseline.
+
+## 2026-11-16 — Current core earnings reassessment
+
+Current FY2026 normalized basic EPS downside/base/upside is **4.73/5.11/5.50**; diluted-share proxy **4.70/5.08/5.46**. Construction-only after-tax EPS proxy is4.32/4.68/5.06. Assumed core tax20%, basic shares201.600084m, diluted proxy202.9m; the exact Q3 diluted denominator remains unverified. Preferred9M PBT1743.635 less FVTPL654.304, land110.929, compensation16.600, PP&E/investment disposals7.229, credit reversal4.981 and FX3.537 =946.055; tax anew yields net756.844 and EPS3.75. BaseQ4 revenue2200m ×GM21% −opex145m +recurring net nonop25m =PBT342m. Reported zero-new-Q4-mark basic EPS8.35/8.73/9.11 is only a conditional bridge. Using actual tax with20% item addbacks leaves a0.449/share9M tax residual; never mix that method with full retaxing. FY2026 diluted3.97 is superseded. Prior2027/2028 EPS4.13/4.37 and DPS3.55–4.72 remain historical and are not re-underwritten. See [2026-11-16 core EPS reassessment](model/2026-11-16-core-eps-refresh.md) and its JSON for all assumptions and sensitivities.
+
+## 2026-11-16 — Historical tax and share-basis comparison
+
+The [FY2024/FY2025 payout bridge](model/2026-11-16-historical-fvtpl-payout.md) separates FVTPL-only removal from the multi-item2026 normalization. Whole-base20% retaxing gives payout101.90%/102.33%; subtracting an assumed20%-taxed FVTPL contribution from actual net gives94.57%/98.95%. Historical2025 EPS3.3 is an actual-tax subtraction approximation (3.3350), while whole-base retaxing gives3.2248. In2024 weighted-share adjusted EPS1.9555 (subtraction) or1.8148 (retaxing) cannot be divided into post-reduction DPS2.15 without a share-basis caveat. No revision to current2026 EPS5.11 basic/5.08 diluted proxy or new DPS estimate.
+
+## 2026-11-16 — Near-full core payout as a conditional illustration
+
+If FY2026 normalized basic EPS5.11 is realized and comparable capital allocation continues, a100% cash payout of that analyst-defined base implies2027 cash DPS about5.11 and about1030.444m total cash on the unchanged share basis. A90% sensitivity gives4.60. These are arithmetic illustrations, not an adopted DPS forecast or probability range; [exact inputs and conditions](model/2026-11-16-payout-continuation-sensitivity.json). Using diluted EPS to infer actual total dividend would mix share bases.
+
+The historical adjusted payout near100% is an ex-post ratio, not evidence that management explicitly targets our normalized numerator. Historical aggregate reported-profit payout63.58%/73.62% could also explain the observed decisions. The historical comparison removed only FVTPL; the FY2026 model also excludes disposal, compensation, FX and other gains. Parent cash after taxes/reserves/project commitments, market losses and the cash/stock decision must still be verified. No mechanical multiplication establishes legal or liquid capacity, and retaining cash for new projects can reduce the dividend even if EPS is achieved. Current EPS and the previously unendorsed DPS history are unchanged. Sources: [historical bridge and retained primary evidence](model/2026-11-16-historical-fvtpl-payout.md); issuer shareholder page and2026 AGM minutes re-accessed2026-11-16: <https://www.ckgroup.com.tw/zh-TW/shareholder.html>, <https://www.ckgroup.com.tw/storage/app/uploads/public/6a2/a13/edb/6a2a13edb7ca9515033655.pdf>.
