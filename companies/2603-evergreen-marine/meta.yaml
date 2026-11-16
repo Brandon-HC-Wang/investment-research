@@ -5,11 +5,12 @@ market: TWSE
 status: active
 confidence: medium
 priority: 1
-last_update: 2026-10-12
-next_action: Verify Q3 earnings and parent cash/remittance/capital commitments against the 2026-10-12 dividend supplement.
+last_update: 2026-11-16
+next_action: Review November revenue on 2026-12-11 against FY2026 EPS base 50.95; verify Q4 tax and parent funding before renewing dividend estimates.
 watch_items:
   - Monthly revenue and WCI/SCFI direction
   - Suez and Red Sea routing by OCEAN Alliance
   - Vessel deliveries, liftings, utilization, and cost per TEU
   - Newbuilding prepayments, borrowings, lease liabilities, and dividends
-  - Conditional 2027 cash dividend and parent funding bridge; 2026-10-12 enrichment
+  - FY2026 diluted EPS 43.67/50.95/56.42; Q4 revenue, margin and tax
+  - Parent remittances and vessel funding; October DPS estimates are historical

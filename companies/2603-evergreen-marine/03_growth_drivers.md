@@ -48,3 +48,7 @@ The OCEAN Alliance extension to at least 2032 supports long-term network breadth
 ## 2026-10-12 — Eight-company dividend enrichment
 
 Sector driver cases and FY2026-FY2028 replacement sensitivities are now quantified in [dated EPS/dividend/cash supplement](model/2026-10-12-dividend-enrichment.md). They remain analyst estimates; monthly revenue cannot establish product/store/project margins or parent collections. Subsidiary remittances, vessel funding schedule, freight volume/rate mix and payment-window cash.
+
+## 2026-11-16 — Realization versus forward freight rates
+
+October revenue of TWD53.603 billion confirms strong realization, while 2026-11-12 WCI USD4,305/FEU, down 2% that week, argues for caution on Q4 persistence. Base November/December revenue is TWD51/48 billion and Q4 margin 30%, below Q3 35.35%. Spot quotes and company realization have different mixes and timing. Fleet efficiency remains a hypothesis, not the proven cause of Q3 margin. The old 53-vessel schedule is dated and must be refreshed before assuming remaining deliveries. [Causal analysis and primary sources](model/2026-11-16-q3-eps-refresh.md).

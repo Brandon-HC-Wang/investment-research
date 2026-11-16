@@ -1,5 +1,17 @@
 # Valuation
 
+## Current valuation interpretation — 2026-11-16
+
+Assess operations before valuation: stronger FY2026 cyclic earnings do not establish a higher sustainable multiple. Current diluted EPS cases are 43.67/50.95/56.42; selected-gain-adjusted base 50.60 is still cyclical. Retain 22-28 only as a low-confidence mid-cycle sensitivity and the 26.48/26.93 FY2027/FY2028 base cases only as unrefreshed operating sensitivities.
+
+P/B remains the primary asset/cycle anchor, normalized P/E a cross-check. 2026-09-30 parent equity TWD608.694 billion / 2.165043 billion current shares = TWD281.15 book value/share. Book value is neither liquidation value nor a price target. Cash TWD223.842 billion must be assessed with debt, TWD90.766 billion leases and USD7.1946 billion unpaid multi-year newbuild commitments; do not add gross cash or commitments twice.
+
+No current market quote or new price target/multiple is used. September prices and valuation tables, and October payout/yield estimates below, remain historical; they are not refreshed comparisons. Higher EPS does not revalidate the October cash budget. [Current model and sources](model/2026-11-16-q3-eps-refresh.md).
+
+## Historical analysis through 2026-10-12
+
+The following prior analysis is preserved verbatim; current estimates and conclusions are above.
+
 > Current dated supplement: [2026-10-12](model/2026-10-12-dividend-enrichment.md). Older dated sections below remain historical.
 
 Valuation follows the operating thesis and is not a recommendation.

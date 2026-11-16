@@ -10,3 +10,7 @@
 - **信心：** FY2026 為中；2027 正常化獲利為低。
 - **Repository 影響：** 完整研究已整合至 [`../../companies/2603-evergreen-marine/`](../../companies/2603-evergreen-marine/08_thesis.md)，時點狀態保存於 [`history/2026Q2.md`](../../companies/2603-evergreen-marine/history/2026Q2.md)。
 - **下一步驗證：** 9 月營收後刷新，並以 Q3 財報核對航線組合、利潤率、現金流、負債及造船預付款。
+
+## 2026-11-16 — Q3 重評與 FY2026 EPS
+
+核對核閱 Q3 財報與官方 10 月營收；舊營收預測接近，但利潤率與稅率假設遭否定。FY2026 稀釋 EPS 保守／基準／樂觀 43.67／50.95／56.42，基本基準 51.00。強勁循環獲利不驗證長期複利或母公司配息能力。保留舊快照、模型及股利估計為歷史。[Canonical 有日期重評](../../companies/2603-evergreen-marine/model/2026-11-16-q3-eps-refresh.md)。

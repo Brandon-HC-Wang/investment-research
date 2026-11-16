@@ -62,3 +62,33 @@ Append-only register. Valid statuses are `Open`, `Verified`, and `Rejected`.
 - **Expected window:** Q3 2026 disclosures through 2027 H1.
 - **Model effect:** FY2026E normalized diluted EPS 36.65; FY2027E/FY2028E 26.48/26.93. Estimated 2027 ordinary cash DPS 11.27-18.33, point 17.97, downside 0.00.
 - **History:** 2026-10-12 — Opened; projections are not verified distributable earnings.
+
+## 2026-11-16 — Status events and replacement assumptions
+
+Latest events below govern current status; earlier fields are historical.
+
+- **A-2026-001 — Rejected, 0% confidence in the original test:** Q3 revenue TWD146.776 billion passed the approximate revenue condition, but operating margin 35.35% rejected 23-27%. Cause of forecast error: margin and tax, not revenue. [S1 and model](model/2026-11-16-q3-eps-refresh.md).
+- **A-2026-002 — Open, 60% confidence:** October supports gradual realization; November WCI weakness contradicts indefinite persistence. The Q4 test remains pending through 2027-03.
+- **A-2026-003 — Open, 35% confidence:** TWD22-28 mid-cycle range remains an unverified valuation sensitivity; high Q3 does not verify it.
+- **A-2026-004 — Open, 45% confidence:** No new per-TEU return evidence; debt/capex increase keeps the fleet-efficiency thesis conditional.
+- **A-2026-005 — Open, EPS 35% / cash 30% confidence in the prior multi-year/cash path:** FY2026 component superseded by A-2026-006; old cash and 2027-2028 assumptions remain unverified. Historical DPS is not renewed.
+
+### A-2026-006 — Q4 revenue and margin bridge
+
+- **Description / claim:** Lagged freight realization supports FY2026 base diluted EPS 50.95 despite sequential easing.
+- **Status / opened / confidence:** Open / 2026-11-16 / 60%.
+- **Mechanism:** October actual TWD53.603 billion plus November/December 51/48; Q4 operating margin 30%, net nonop 1.8, tax 16%, NCI 0.5; shares 2,167.110 million.
+- **Support:** Strong October revenue and Q3 actual margin 35.35%; **contradiction:** WCI weakening and fixed-cost/depreciation burden.
+- **Confirmation:** Monthly realization near 51/48 and Q4 margin near 30%; **rejection/rebuild:** November below 45, December below 40, margin below 25%, tax above 20%, material dilution.
+- **Window / model effect:** November 2026 through FY2026 filing; FY diluted EPS 43.67-56.42. Margin one-point sensitivity about 0.59 EPS.
+- **History:** 2026-11-16 Open; [calculation and sources](model/2026-11-16-q3-eps-refresh.md).
+
+### A-2026-007 — Q4 effective tax rate
+
+- **Description / claim:** Q4 tax is 16% in base, 13-20% in scenarios; Q3's 12.4% is not blindly extended.
+- **Status / opened / confidence:** Open / 2026-11-16 / 45%.
+- **Mechanism:** Geographic profit mix, deferred tax and retained-profit tax affect earnings after shipping profit.
+- **Support:** 9M effective tax 15.41%; **contradiction:** Q3 12.40% versus derived H1 20.54% shows variability; detailed geographic reconciliation is incomplete.
+- **Confirmation:** Q4 filing tax near 16% with explained composition; **rejection:** over 20% or a discrete material tax charge.
+- **Window / model effect:** FY2026 filing; each one-point Q4 tax change changes EPS about 0.22.
+- **History:** 2026-11-16 Open; [S1 tax note and model](model/2026-11-16-q3-eps-refresh.md).

@@ -1,10 +1,11 @@
 coverage: initiated
 priority: 1
 confidence: medium
-next_review: 2026-11-16
-last_thesis_update: 2026-10-12
+next_review: 2026-12-11
+last_thesis_update: 2026-11-16
 watch_items:
-  - Conditional 2027 cash dividend and parent funding bridge; 2026-10-12 enrichment
+  - FY2026 diluted EPS 43.67/50.95/56.42; November revenue and Q4 tax
+  - Parent remittances and vessel funding; October DPS estimates are historical
   - Monthly revenue and WCI/SCFI direction
   - Suez and Red Sea routing by OCEAN Alliance
   - Vessel deliveries, liftings, utilization, and cost per TEU

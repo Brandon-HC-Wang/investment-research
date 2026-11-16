@@ -61,3 +61,32 @@
 - **Resolution method:** Reconcile Q3 parent/consolidated filings, cash classifications, payment timing and board distributions against [dated EPS/dividend/cash supplement](model/2026-10-12-dividend-enrichment.md).
 - **Thesis effect:** Until confirmed, forward yield is conditional, not a verified income floor.
 - **History:** 2026-10-12 — Opened; retaining parent PDFs resolves source access, not future distributable cash.
+
+## 2026-11-16 — Status updates
+
+Q-2026-001 remains **Open**: Q3 margin and October revenue are now known, but route liftings/rate/mix decomposition is still absent. Q-2026-002/003/004 remain **Open**: spot weakness does not prove broad Suez normalization or newbuild returns; maintenance/growth spending split is missing. Q-2026-005 remains **Open**: higher group profit does not resolve parent remittances or renew the prior DPS budget. Resolution methods remain those above, with next monthly review 2026-12-11 and annual-filing review for fleet/cash questions.
+
+### Q-2026-006 — Why was Q3 EPS materially above the prior model?
+
+- **Status:** Resolved.
+- **Opened / resolved:** 2026-11-16 / 2026-11-16.
+- **Evidence:** S1 pp. 8-9, 53-56; [dated bridge](model/2026-11-16-q3-eps-refresh.md).
+- **Conclusion:** Revenue was close, but actual operating margin 35.35% versus modeled 25% and tax 12.40% versus 20% explain the major miss. Small gains do not explain the result.
+- **Thesis effect:** Raise FY2026 EPS; reject A-2026-001 original margin test without inferring sustainable 2027 earnings.
+- **History:** 2026-11-16 Open investigation, then Resolved on reviewed filing reconciliation.
+
+### Q-2026-007 — Does Q3's low tax persist in Q4?
+
+- **Status / opened:** Open / 2026-11-16.
+- **EPS materiality:** High; base Q4 one-point tax difference is about TWD0.22 EPS.
+- **Evidence gap:** Geographic earnings allocation, deferred-tax drivers and retained-profit-tax timing do not yet provide a Q4 bridge.
+- **Resolution:** Reconcile S1 note 6(31) with FY2026 tax note, country mix and one-off tax items; next trigger annual filing. Keep 13-20% scenarios meanwhile.
+- **Thesis effect / history:** 2026-11-16 Open; limits precision of the TWD51 FY2026 base case.
+
+### Q-2026-008 — Minor monthly versus financial revenue difference
+
+- **Status / opened:** Open / 2026-11-16.
+- **EPS materiality:** Immaterial at TWD0.006 million, but relevant to evidence integrity.
+- **Evidence:** S2 9M monthly total 338,448.560 versus S1 338,448.554, both TWD million.
+- **Resolution:** Check amended monthly filings or subsequent issuer reconciliation; use reviewed financial revenue for EPS, retain original monthly bytes. Next review 2026-12-11.
+- **Thesis effect / history:** 2026-11-16 Open; no material earnings effect, no forced reconciliation.

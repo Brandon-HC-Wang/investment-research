@@ -1,5 +1,17 @@
 # EPS Model
 
+## Current model — 2026-11-16
+
+**Estimate:** FY2026 diluted EPS downside/base/upside **43.67/50.95/56.42**, basic EPS **43.71/51.00/56.47**. Base approximately **TWD51**, selected-gain-adjusted diluted EPS **50.60**. Latest reported 9M basic/diluted EPS **32.77/32.74**. Forecast only Q4; use actual 9M parent profit and reported weighted shares, not rounded quarterly EPS addition.
+
+Base Q4 revenue TWD152.603 billion = October actual 53.603 + November estimate 51 + December estimate 48; operating margin 30%, net nonop TWD1.8 billion, tax 16%, NCI TWD0.5 billion. Full bridge, downside/upside inputs, normalization, sensitivity and source references are in the [current dated model](model/2026-11-16-q3-eps-refresh.md) and [calculation JSON](model/2026-11-16-q3-eps-refresh.json).
+
+This supersedes the 2026-10-12 FY2026 forecast. FY2027/FY2028 base diluted EPS 26.48/26.93 remain unchanged low-confidence sensitivities; TWD22-28 remains a provisional mid-cycle valuation sensitivity. The October cash-dividend estimates are historical and not renewed. Confidence is medium (60% judgment), not a statistical interval.
+
+## Historical analysis through 2026-10-12
+
+The following prior analysis is preserved verbatim; current estimates and conclusions are above.
+
 > Current dated supplement: [2026-10-12](model/2026-10-12-dividend-enrichment.md). Older dated sections below remain historical.
 
 ## Model status

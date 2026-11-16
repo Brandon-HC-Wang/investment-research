@@ -9,3 +9,7 @@
 - **Current implication:** No model change. Treat this as an early warning rather than proof of rate normalization.
 - **Next verification:** OCEAN Alliance routing, sustained Suez transit counts, insurer war-risk pricing, and carrier schedule announcements.
 - **Promotion target:** [03_growth_drivers.md](03_growth_drivers.md) if normalization becomes broad and persistent.
+
+## 2026-11-16 — Forecast discipline
+
+The old revenue forecast was close but margin and tax were wrong. Preserve this error: matching revenue did not validate the EPS model. Q3 operating margin 35.35% and tax 12.40% defeated the prior 25%/20% assumptions. WCI is a directional input, not Evergreen's revenue rate. See the [current bridge](model/2026-11-16-q3-eps-refresh.md).

@@ -8,3 +8,7 @@ Store retained source artifacts by evidence type. Do not move numbered research 
 - `news/`: decision-relevant secondary evidence only.
 
 Use ISO dates in filenames and preserve publication date, source, access date, reporting period, units, and page references.
+
+## 2026-11-16 refresh
+
+[Source manifest](2026-11-16-q3-eps-refresh.json) records publication/access dates, official URLs, retrieval path, sections/pages, file sizes and SHA-256. It retains the complete Q3 filing, official listing, original TWSE monthly endpoint bytes and Drewry HTML. Interpretations belong in the [dated model](../model/2026-11-16-q3-eps-refresh.md).

@@ -1,5 +1,15 @@
 # Financials
 
+## Current assessment — 2026-11-16
+
+**Fact:** 2026Q3 revenue / operating profit / parent profit were TWD146.776 / 51.883 / 46.615 billion; basic/diluted EPS 21.53/21.51. 9M parent profit was TWD70.953 billion, EPS 32.77/32.74. Q3 operating margin 35.35% and tax 12.40% explain the old forecast miss. 9M CFO was TWD105.300 billion; CFO less PPE cash purchases, other non-current additions and lease principal was only TWD7.238 billion before dividends and other flows. Cash TWD223.842 billion includes financing effects; unpaid ship commitments were USD7.1946 billion.
+
+October revenue was TWD53.603471 billion; financial-statement 9M revenue is TWD6,000 below monthly YTD. Use reviewed financial revenue in earnings calculations. The interim review has a qualified conclusion for some unreviewed equity-method investees. See [dated reassessment, financial bridge and primary sources](model/2026-11-16-q3-eps-refresh.md).
+
+## Historical analysis through 2026-10-12
+
+The following prior analysis is preserved verbatim; current estimates and conclusions are above.
+
 ## Current financial profile
 
 Reporting currency is TWD and the fiscal year ends 31 December. 2026H1 revenue declined 2.4% year over year, but the quarterly trajectory turned sharply: Q2 revenue rose 21.6% from Q1 and operating margin recovered to 18.4% from 10.3%. The earnings recovery is operating, not a financial-asset revaluation story. Cash generation is strong, but the apparent net-cash cushion is partly committed to a large newbuilding program.

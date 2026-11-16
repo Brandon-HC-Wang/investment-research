@@ -1,0 +1,67 @@
+{
+  "as_of": "2026-11-16",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "2026Q3 consolidated financial report",
+      "publisher": "Evergreen Marine / PwC / TWSE",
+      "published": "2026-11-12",
+      "accessed": "2026-11-16",
+      "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=2603&year=115&seamon=3&mtype=A&dtype=AI1",
+      "retrieval": "Complete PDF retained from FinancialFilings mirror; official TWSE listing independently verifies filename 202603_2603_AI1.pdf, 3534539-byte size and upload time 115/11/12 19:31:20. Official PDF downloads were interrupted; official-vs-mirror complete-byte parity was not verified.",
+      "mirror": "https://cdn.financialreports.eu/financialreports/media/filings/52158/2026/RNS/52158_rns_2026-11-13_5a8fb616-c720-4c28-82d8-91c8020a34bb.pdf",
+      "pages": "4-12, 41-43, 49-56, 67",
+      "path": "sources/earnings/2026Q3-evergreen-consolidated-financial-report.pdf",
+      "bytes": 3534539,
+      "sha256": "a0ed429113d1a0a2cac2d21476b92c6755d8d2a637850dd30f1015309743032b"
+    },
+    {
+      "id": "S2",
+      "title": "Listed companies monthly revenue, 11510, row 2603",
+      "publisher": "TWSE OpenAPI / company filing",
+      "published": "2026-11-09 company announcement; endpoint table date 1151115",
+      "accessed": "2026-11-16",
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+      "section": "Company 2603, data month 11510",
+      "path": "sources/monthly_revenue/2026-11-16-twse-monthly-revenue.json",
+      "bytes": 607548,
+      "sha256": "6be6ceb15a3889951c3775be1c5d3a7dbef12d010955a92c17df814274273c88"
+    },
+    {
+      "id": "S3",
+      "title": "World Container Index - 12 Nov",
+      "publisher": "Drewry",
+      "published": "2026-11-12",
+      "accessed": "2026-11-16",
+      "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "section": "Detailed assessment for Thursday, 12 Nov 2026",
+      "path": "sources/news/2026-11-12-drewry-wci.html",
+      "bytes": 112135,
+      "sha256": "cfb1f0a366edaedc9f103a076e6fd6d5d52713ae1836e81905aaa854b2569394"
+    },
+    {
+      "id": "S1-listing",
+      "title": "TWSE 115Q3 electronic filing listing for 2603",
+      "publisher": "TWSE",
+      "published": "2026-11-12 upload listing",
+      "accessed": "2026-11-16",
+      "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=2603&year=115&seamon=3&mtype=A&dtype=AI1",
+      "path": "sources/earnings/2026-11-16-twse-q3-listing.html",
+      "encoding": "Big5; original bytes",
+      "bytes": 3647,
+      "sha256": "7b83f0110591432bcc148f36fac2132340a61226cfa6625b2e1baaefd3588453"
+    }
+  ],
+  "verification": {
+    "pdf_pages": 100,
+    "pdf_encrypted": false,
+    "visually_checked_pages": [
+      4,
+      5,
+      8,
+      9,
+      12
+    ],
+    "official_complete_byte_parity": false
+  }
+}

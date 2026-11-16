@@ -1,5 +1,17 @@
 # Investment Thesis
 
+## Current thesis — 2026-11-16
+
+**Opinion:** Q3 confirms stronger current operating earnings than previously modeled; it does not prove durable per-share compounding. Scale, alliance access and fleet efficiency support relative resilience, while effective freight rates and capacity still control returns. Q3's 35.35% operating margin and 12.40% tax materially exceeded the old earnings assumptions.
+
+FY2026 diluted EPS is estimated at **43.67/50.95/56.42**; the base assumes Q4 margin falls to 30% and tax rises to 16%. 2027/2028 base sensitivities remain 26.48/26.93 at low confidence; mid-cycle EPS 22-28 is unverified. Funding and fleet returns remain the central replacement-driver tests. No current dividend forecast is established.
+
+Rebuild if November revenue is below TWD45 billion, December below TWD40 billion, Q4 margin below 25%, tax above 20%, or material dilution occurs. Confirm near-term assumptions with revenue near 51/48 and Q4 margin near 30%. Strong 9M CFO is partly absorbed by prepayments and lease principal; higher EPS does not automatically mean higher distributable cash. [Full reassessment and evidence](model/2026-11-16-q3-eps-refresh.md). Confidence medium for FY2026, low beyond it; next review 2026-12-11 after November revenue.
+
+## Historical analysis through 2026-10-12
+
+The following prior analysis is preserved verbatim; current estimates and conclusions are above.
+
 > Current dated supplement: [2026-10-12](model/2026-10-12-dividend-enrichment.md). Older dated sections below remain historical.
 
 This is not a buy, sell, or hold recommendation.
