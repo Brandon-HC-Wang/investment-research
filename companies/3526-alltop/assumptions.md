@@ -23,3 +23,20 @@
 - **History:** 2026-11-03 Open, 55%; next review 2026-11-16 and 2026-12-17.
 
 Sources: [S1–S9](sources/README.md). These probabilities are analyst judgments, not statistical estimates.
+
+## 2026-11-16 — Current status events
+
+- **A-2026-001 — Open, 55%:** Q3 margin/operating-profit recovery supports current content economics, but October growth slowed and 9M diluted EPS still lagged revenue. No verified 2027-2028 production schedule; retain the original confirmation/rejection window.
+- **A-2026-002 — Open, 55%:** Group cash/deposit and CB dates are now verified; RMB27m subsidiary dividend is approved, not received. Parent availability, final reduction timing and subsequent CB adjustments remain unresolved; no ordinary-DPS forecast adopted.
+
+### A-2026-003 — FY2026 earnings bridge
+
+- **Opened / status / confidence:** 2026-11-16 / Open / 60% for the current-year base; lower confidence in the simplified diluted share/addback bridge.
+- **Claim:** FY2026 basic/diluted EPS near 18.97/16.90, without assuming reduction execution in 2026.
+- **Mechanism:** October revenue 397.775 plus November/December 430/445 million; Q4 GM49%, opex215, net nonop0, tax17%; FY basic/diluted shares66.6873895452/76.8626027397 million. Reported 9M numerator plus scenario Q4, with CB numerator adjustments.
+- **Support:** Q3 margin recovery, reviewed 9M profit, official October revenue; **contradiction:** October slowing, inventory provisions, FX and conversion uncertainty.
+- **Confirmation:** Revenue near430/445, Q4 GM near49%, continued collections and disclosed dilution broadly matching the model.
+- **Rejection/rebuild:** Two months below380, Q4 GM below47%, larger FX losses, material conversions or any reduction execution/accounting change.
+- **Window:** 2026-11 through FY2026 filing; next review2026-12-11.
+- **Model effect:** Basic EPS17.58-20.04, diluted15.69-17.83; one-point Q4 GM changes basic/diluted EPS about0.16/0.14.
+- **History:** 2026-11-16 Open; [source-backed scenarios](reports/2026-11-16-revenue-eps-capital-reduction.md). No verified full-year result or guaranteed dividend.

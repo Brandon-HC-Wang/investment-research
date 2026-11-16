@@ -1,5 +1,17 @@
 # Alltop — Financials
 
+## Current assessment — 2026-11-16
+
+**Fact:** 2026Q3 revenue TWD1,262.689 million, gross margin 48.41%, operating margin 31.84%, parent profit 327.423, basic/diluted EPS 4.86/4.45. 9M revenue 3,574.585, parent profit 925.837, basic/diluted EPS 13.94/12.38. October revenue 397.775, -10.11% MoM/+13.66% YoY; YTD monthly revenue +25.46%. Q3 margins recovered from Q2, but 9M revenue +26.85% still outpaced diluted EPS +9.65%.
+
+9M FX loss 98.883 and inventory provisions 65.676 constrain profit conversion. CFO 961.247 covers net profit 1.04×; selected cash after PPE/prepayments/intangibles/leases 782.596 is below cash distributions 1,108.998. Cash plus deposits 4,793.139 coexists with CB liabilities 2,015.345. These are group amounts, not a parent distribution budget. Monthly versus reviewed 9M revenue differs by 0.387 million and remains Open.
+
+[Current tables, cash/CB bridge and primary evidence](reports/2026-11-16-revenue-eps-capital-reduction.md).
+
+## Historical analysis through 2026-11-03
+
+Prior dated analysis is preserved below; current conclusions and estimates are above.
+
 ## 2026-11-03 reported baseline
 
 All amounts are consolidated TWD million except reported EPS in TWD/share. Source: S2, pp. 4–8, 32, 35–36; S4, pp. 9–10. Ratios and growth rates below are calculations from reported values, not management forecasts. [Source register](sources/README.md).

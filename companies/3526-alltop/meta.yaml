@@ -5,10 +5,10 @@ market: TPEx
 status: qualifying
 confidence: medium
 priority: 2
-last_update: 2026-11-03
-next_action: Review Q3 margins, diluted shares and parent cash by 2026-11-16; verify 2026-12-17 meeting and final reduction terms.
+last_update: 2026-11-16
+next_action: Review November revenue on 2026-12-11 against FY2026 basic/diluted EPS base 18.97/16.90; verify 2026-12-17 EGM, parent funding and final implementation/CB terms.
 watch_items:
-  - Q3 gross/operating margin and diluted-EPS conversion
+  - Q4 revenue, GM, FX and FY2026 basic/diluted EPS 18.97/16.90
   - Parent cash, bond maturity/put rights and reduction adjustment notices
   - FY2027–2028 production wins, qualified content and Vietnam utilization
   - 2026-12-17 shareholder decision and final execution/payment schedule

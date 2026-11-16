@@ -1,5 +1,17 @@
 # Alltop — Thesis
 
+## Current view — 2026-11-16
+
+**Opinion:** Q3 profit conversion recovered sequentially, improving the evidence for a growing server/automotive connector business. However, 9M revenue growth 26.85% versus diluted-EPS growth 9.65%, FX losses, inventory provisions and October slowing prevent a durable-compounding conclusion. Confidence medium for current economics/FY2026, low for 2027-2028.
+
+FY2026 basic base EPS 18.97, diluted base 16.90; basic downside/upside 17.58/20.04 and diluted 15.69/17.83. Growth must come from production content, pricing and cash, not a 25% reduction in share count. The 2026-12-17 EGM is prospective, with no verified reduction exchange/suspension/refund date or 2027 ordinary DPS.
+
+Confirm with November/December revenue near 430/445 million, Q4 GM near 49% and cash collection. Rebuild on two months below 380, Q4 GM below 47%, adverse FX or new conversion/execution notices. The original two-period profit-conversion falsification test remains. Next review 2026-12-11, then 2026-12-17. [Full reassessment and event arithmetic](reports/2026-11-16-revenue-eps-capital-reduction.md).
+
+## Historical analysis through 2026-11-03
+
+Prior dated analysis is preserved below; current conclusions and estimates are above.
+
 ## Current view — 2026-11-03
 
 **Opinion; confidence medium on current economics, low on long-range earnings:** Alltop has plausible server and automotive content opportunities and substantial operating profitability. The evidence supports a growing business, but not an assumption that revenue growth produces equivalent diluted-EPS growth. The reduction is capital allocation, not a substitute for improving operating profit. [Financials](02_financials.md), [drivers](03_growth_drivers.md), [event review](06_notes.md).

@@ -13,3 +13,7 @@ Management statements relayed by Economic Daily News on 2026-08-05 describe BBU 
 | FY2028 | Next-generation platforms and broader customer adoption | Repeat wins across generations; evidence of stable share and pricing |
 
 Automotive volume and energy-storage applications could diversify demand, but customer price concessions can erase unit growth. Separate shipment growth from ASP, FX and mix. No quantified cancelability, backlog or 2027–2028 contribution schedule was verified in this review; [Q-2026-003](07_open_questions.md) controls this gap.
+
+## 2026-11-16 — Q3 recovery with slower October growth
+
+Q3 revenue +30.32% YoY and operating profit +39.91% support partial operating leverage, while October revenue +13.66% YoY/-10.11% MoM requires caution. Base Q4 revenue is 1,272.775 million, roughly flat with Q3. New server power/data and automotive/storage content, plus Vietnam execution, remain candidate replacement drivers rather than verified 2027-2028 orders. Track content, qualified production, pricing, margin, provisions and cash instead of treating all server sales as AI revenue. [Primary product/financial evidence and forecast](reports/2026-11-16-revenue-eps-capital-reduction.md).

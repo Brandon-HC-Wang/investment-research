@@ -1,5 +1,15 @@
 # Alltop — Valuation
 
+## Current measurement discipline — 2026-11-16
+
+Operating case first: Q3 margins recovered, October growth slowed, FY2026 basic/diluted base estimates are 18.97/16.90. Normalized diluted P/E remains the preferred eventual method, with a cash-flow cross-check; the exact normalized diluted numerator and parent funding bridge are still unresolved. No current quote, target or new multiple is adopted.
+
+Always match price, EPS, holding size and dividend on the same share basis. A static 1/0.75 EPS scaling is not earnings growth, and using an old price with reduced-share EPS overstates apparent cheapness. The cash refund TWD2.5 per old share is capital repayment, separate from ordinary DPS; historical 2026 cash 16.84112667 included capital-surplus distribution and is not a 2027 guarantee. [Current evidence and matched-basis illustrations](reports/2026-11-16-revenue-eps-capital-reduction.md). Earlier prices below are historical.
+
+## Historical analysis through 2026-11-03
+
+Prior dated analysis is preserved below; current conclusions and estimates are above.
+
 ## 2026-11-03 measurement discipline
 
 Business and earnings assessment precedes valuation: see [business](01_business.md), [model](04_eps_model.md) and [thesis](08_thesis.md). Currency TWD. Latest verified close used here is **2026-11-02, 230**, from TPEx S5; this is not a live quote. No target price is set.

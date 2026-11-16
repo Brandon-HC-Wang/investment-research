@@ -1,5 +1,17 @@
 # Alltop — EPS Model
 
+## Current FY2026 model — 2026-11-16
+
+**Estimate:** Basic EPS downside/base/upside **17.58/18.97/20.04**; diluted EPS **15.69/16.90/17.83**. Base approximately TWD19 basic/TWD17 diluted, medium confidence (60% judgment). Actual 9M EPS is 13.94 basic/12.38 diluted. Only Q4 is forecast; do not annualize Q3 or add rounded period EPS.
+
+Base Q4 revenue 1,272.775 million = October actual 397.775 + November estimate 430 + December estimate 445; GM 49%, opex 215, net nonop 0, tax 17%. FY basic/diluted weighted shares 66.6873895452/76.8626027397 million; diluted numerator includes actual 9M CB interest/valuation addback 25.196 plus estimated Q4 after-tax CB interest. No FY2026 reduction execution assumed. The proposal is not authority to multiply FY EPS by 1/0.75.
+
+The 9M financial-instrument gain removal is a basic-EPS sensitivity only (base 18.87); a complete normalized diluted bridge remains Open to avoid double-adjusting CB valuation. FY2025 reported basic/diluted EPS 16.97/15.42; FY2027/FY2028 numerical forecasts remain withheld pending production and execution/share evidence. [Full model and assumptions](reports/2026-11-16-revenue-eps-capital-reduction.md), [calculations](model/2026-11-16-eps-scenarios.json). This supersedes the earlier FY2026 forecast-withheld state while preserving it below.
+
+## Historical analysis through 2026-11-03
+
+Prior dated analysis is preserved below; current conclusions and estimates are above.
+
 ## 2026-11-03 initial model boundaries
 
 Revenue = customer platform units × qualified content × supplier share × ASP/mix × FX. Gross profit less operating costs, plus nonoperating items, less tax gives attributable profit; divide by the matching weighted-average basic or diluted share count. [Reported baseline](02_financials.md); [sources S2–S4](sources/README.md).

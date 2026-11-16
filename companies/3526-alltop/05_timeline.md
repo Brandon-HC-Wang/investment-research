@@ -15,3 +15,13 @@
 | 2026-12-17 | Proposed extraordinary shareholder meeting; future approval event, not completed reduction (S1) |
 
 [Sources](sources/README.md); [initial snapshot](history/2026Q4.md).
+
+## 2026-11-16 — Dated evidence update
+
+- 2026-11-05: Q3 report approved/reviewed; 9M basic/diluted EPS 13.94/12.38. Suzhou subsidiary RMB27m cash-dividend resolution and CB capital-registration decision disclosed.
+- 2026-11-06: October revenue 397.775 million, +13.66% YoY.
+- 2026-11-11: Official Q3 PDF uploaded; downloaded complete from TWSE on 2026-11-16.
+- 2026-11-16: FY2026 estimate adopted: basic 17.58/18.97/20.04, diluted 15.69/16.90/17.83. Prior snapshots/reports retained. [Dated analysis](reports/2026-11-16-revenue-eps-capital-reduction.md).
+- 2026-11-18 through 2026-12-17: EGM book closure, not a trading-suspension or reduction execution timetable.
+- 2026-12-11: Next internal review after November revenue; 2026-12-17: proposed EGM.
+- 2027-01-29 / 2027-02-14: CB6 put / CB5 maturity; verify settlements/conversions and parent funding.

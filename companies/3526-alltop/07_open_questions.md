@@ -31,3 +31,41 @@ S5/S6 establish timing and net selling. They do not identify motive or the isola
 ## Q-2026-005 — Mechanical value loss
 
 **History: 2026-11-03 Open → Resolved.** S1 and S7 show 1,000 shares become 750 plus TWD 2,500. At an illustrative old price 257, reference price 339.3333 preserves total value before market moves, rounding, costs and timing. Conclusion: 25% is share-count reduction, not automatic 25% wealth loss. Confidence high; thesis effect: removes mechanical value destruction as an explanation, without resolving Q-2026-004.
+
+## 2026-11-16 — Status updates and new questions
+
+- **Q-2026-001 — Open:** Q3 GM48.41% versus Q2 47.60% and inventory provisions are verified. Full mix/price/copper/FX/ramp attribution remains absent; next trigger Q4 filing/management explanation.
+- **Q-2026-002 — Open:** Group cash/deposits, CB5 maturity and CB6 put are verified. Parent funds, remittance receipt, final reduction schedule and bond adjustments remain missing. R9's RMB27m approval is progress, not a completed parent cash bridge. Review2026-12-17 and payment notices.
+- **Q-2026-003 — Open:** July product slides support scope; executable FY2027-2028 production/content remains unknown. Review new qualification/production disclosures.
+- **Q-2026-004 — Open:** No new controlled price-event attribution was performed; the earlier motive limitation remains.
+- **Q-2026-005 — Resolved status retained:** New reduction/dividend illustrations confirm matched-basis value arithmetic, not a market-price forecast. Evidence R3/R7/R8; 2026-11-16 supplement to the 2026-11-03 resolution.
+
+### Q-2026-006 — Does FY2026 realize the conditional EPS bridge?
+
+- **Opened / status:** 2026-11-16 / Open.
+- **Question / materiality:** Will Q4 revenue, margin, FX/tax and if-converted adjustments support basic18.97/diluted16.90? High EPS materiality.
+- **Resolution:** Verify November/December revenue and FY2026 financial statements, each CB's dilution/valuation adjustment and actual weighted dates. Do not sum rounded quarterly EPS or insert a full-year reduction scaling. Next review2026-12-11; final annual filing.
+- **History / thesis effect:** 2026-11-16 Open; enables a conditional estimate, not verified earnings.
+
+### Q-2026-007 — Final reduction, dividend amount and event eligibility
+
+- **Opened / status:** 2026-11-16 / Open.
+- **Question / materiality:** What are the effective/exchange/suspension/refund dates, adjusted share/CB terms, and separately approved FY2026 distribution paid2027? High for share comparability, cash and income reliability.
+- **Resolution:** EGM2026-12-17, regulator/issuer/TPEx notices and board dividend resolutions. The November18-December17 EGM book closure does not answer these dates. Check each record/ex-date separately.
+- **History / thesis effect:** 2026-11-16 Open; capital refund cannot establish ordinary dividend or increase wealth by itself.
+
+### Q-2026-008 — Monthly versus reviewed revenue
+
+- **Opened / status:** 2026-11-16 / Open.
+- **Evidence gap / materiality:** Monthly9M3,574.972 versus reviewed3,574.585 million, difference0.387; immaterial to the broad EPS range but relevant to reconciliation integrity.
+- **Resolution:** Amended monthly filings or issuer reconciliation; preserve both and use reviewed9M for model. Next review2026-12-11.
+- **History / thesis effect:** 2026-11-16 Open; no forced offset or invented explanation.
+
+### Q-2026-009 — Fully normalized diluted numerator
+
+- **Opened / status:** 2026-11-16 / Open.
+- **Evidence gap / materiality:** CB option gain8.187 and reported diluted addback25.196 interact. Tax and tranche-specific if-converted/anti-dilution reconciliation is incomplete; current financial-instrument adjustment is small, but modeling discipline matters.
+- **Resolution:** Reconcile R1 notes7/20/27, bond terms and FY2026 numerator; do not subtract the same valuation gain twice. Next trigger annual filing.
+- **History / thesis effect:** 2026-11-16 Open; retain reported-style diluted scenarios, withhold an audited-style normalized diluted point.
+
+[Current evidence and source references](reports/2026-11-16-revenue-eps-capital-reduction.md).

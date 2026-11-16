@@ -15,3 +15,7 @@ All sources accessed 2026-11-03. S5 means S5a and S5b. Primary company/TPEx evid
 - **S10** — [Alltop product catalog](https://www.alltopconnector.com/zh-tw/), Alltop, publication date not stated; server high-power/high-speed, automotive and consumer categories. [Retained artifact](conference_calls/2026-11-03-product-catalog.html).
 
 Machine-readable provenance and hashes: [register](2026-11-03-source-register.json). S8 WACC/capital-structure claims are not adopted as verified financial facts; use consolidated statements for bond liabilities.
+
+## 2026-11-16 refresh — R1-R12
+
+[Current source register](2026-11-16-refresh.json) retains the complete official Q3 PDF, company October release, original TPEx monthly endpoint, dated proposal/EGM/dividend/CB notices, July briefing and current exchange formulas. Original bytes, publication/access dates and SHA-256 are recorded; retained HTML whitespace is intentional. R11 is attributed secondary commentary; R12 is official indexed IAS33 text with direct-download access limitation. [Current report](../reports/2026-11-16-revenue-eps-capital-reduction.md) distinguishes actuals, scenarios, accounting limits and outstanding parent cash evidence. Older S1-S10 remain historical sources.

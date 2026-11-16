@@ -23,3 +23,9 @@ A static EPS rise of 33.33% must be compared with the adjusted price and smaller
 3. **Trading-flow / liquidity hypothesis:** Existing selling may have amplified the response. Flows support net selling; they do not establish why holders sold or whether future trading interruptions drove decisions. Official implementation dates remain unset.
 
 Implication: distinguish operating earnings growth from share-count engineering. Neither “cash reduction always destroys value” nor “higher EPS guarantees a gain” survives the arithmetic. See [thesis](08_thesis.md) and [questions](07_open_questions.md).
+
+## 2026-11-16 — Capital reduction versus ex-dividend
+
+The proposal is unchanged at 25%/TWD2.5 per old share, subject to approvals. The EGM book-closure period is not an announced trading halt, reduction record date or refund date. One thousand old shares become 750 plus TWD2,500 if implemented as proposed. At a hypothetical old price 200, reference price 263.3333 preserves stock plus cash value before market effects.
+
+With an unchanged dividend pool, hypothetical old DPS12 becomes new DPS16, and the same holder receives TWD12,000 either way. If DPS instead stays12, receipts fall from12,000 to9,000. Capital refund is separate from ordinary dividend. Historical FY2025 cash paid2026 at16.84112667 included capital surplus; no2027 ordinary DPS is established. [Full formula, sources and accounting limits](reports/2026-11-16-revenue-eps-capital-reduction.md).

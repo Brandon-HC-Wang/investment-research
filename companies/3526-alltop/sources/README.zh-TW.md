@@ -15,3 +15,7 @@
 - **S10** — [Alltop product catalog](https://www.alltopconnector.com/zh-tw/), Alltop, 發布日未標示; server high-power/high-speed, automotive and consumer categories. [保留檔案](conference_calls/2026-11-03-product-catalog.html).
 
 機器可讀出處與雜湊：[目錄](2026-11-03-source-register.json)。S8 的 WACC／資本結構說法未採為已驗證財務事實，公司債負債以合併財報為準。
+
+## 2026-11-16 更新 — R1-R12
+
+[現行來源清單](2026-11-16-refresh.json) 保留完整官方 Q3 PDF、公司 10 月公告、櫃買月營收原始端點、有日期減資／股東會／股利／可轉債通知、7 月簡報與現行交易所公式。記錄原始位元組、出版／查閱日及 SHA-256；HTML 原有空白刻意保留。R11 為有歸屬次級評論，R12 為官方索引 IAS33 段落、直接下載有存取限制。[現行報告](../reports/2026-11-16-revenue-eps-capital-reduction.md) 區分實際、情境、會計限制及待查母公司現金。舊 S1-S10 保留為歷史來源。

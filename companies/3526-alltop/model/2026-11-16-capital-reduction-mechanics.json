@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-11-16",
+  "status": "proposal_not_executed",
+  "reduction_ratio": 0.25,
+  "exchange_ratio": 0.75,
+  "refund_per_old_share": 2.5,
+  "old_shares": 67.534252,
+  "new_shares": 50.650689,
+  "cash_return": 168.83563,
+  "egm": "2026-12-17",
+  "egm_book_closure": [
+    "2026-11-18",
+    "2026-12-17"
+  ],
+  "implementation_exchange_suspension_payment_dates": null,
+  "illustration": {
+    "not_market_quote": true,
+    "old_holding": 1000,
+    "old_price": 200,
+    "old_value": 200000,
+    "new_holding": 750,
+    "refund": 2500,
+    "reduction_reference": 263.3333333333333,
+    "new_stock_value": 197500,
+    "total_with_refund": 200000,
+    "hypothetical_old_basis_dps": 12,
+    "same_pool_new_basis_dps": 16,
+    "old_dividend": 12000,
+    "new_dividend_same_pool": 12000,
+    "new_dividend_if_dps_stays12": 9000,
+    "combined_theoretical_ex_price": 247.33333333333334
+  },
+  "static_eps_multiple": 1.3333333333333333,
+  "interest_sensitivity": {
+    "deposit_yield_low": 0.0155,
+    "deposit_yield_high": 0.0405,
+    "estimated_tax": 0.17,
+    "full_year_basic_eps_drag_after_reduction_low": 0.042883333333333336,
+    "full_year_basic_eps_drag_after_reduction_high": 0.11205000000000001
+  },
+  "dividend": {
+    "fy2025_cash_per_share_paid2026": 16.84112667,
+    "rounded_earnings_component": 13.53,
+    "rounded_capital_surplus_component": 3.31,
+    "record_date": "2026-04-23",
+    "payment_date": "2026-05-15",
+    "fy2026_distribution_paid2027": "Not declared or estimated here; do not add capital repayment to ordinary DPS"
+  },
+  "accounting": "Static illustration only; do not assume retrospective 33.33% reported EPS uplift. IAS33 paragraphs 26-29 distinguish resource-changing arrangements; final issuer accounting and actual weighted dates are unresolved."
+}
