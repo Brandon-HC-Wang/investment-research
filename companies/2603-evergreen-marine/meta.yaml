@@ -5,8 +5,8 @@ market: TWSE
 status: active
 confidence: medium
 priority: 1
-last_update: 2026-11-16
-next_action: Review November revenue on 2026-12-11 against FY2026 EPS base 50.95; verify Q4 tax and parent funding before renewing dividend estimates.
+last_update: 2026-11-19
+next_action: Review November revenue on 2026-12-11 against FY2026 diluted EPS base 50.95; verify tax and parent funding; see 2026-11-19 report.
 watch_items:
   - Monthly revenue and WCI/SCFI direction
   - Suez and Red Sea routing by OCEAN Alliance

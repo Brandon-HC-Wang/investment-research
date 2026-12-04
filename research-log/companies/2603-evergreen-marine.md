@@ -12,3 +12,9 @@
 ## 2026-11-16 — Q3 reassessment and FY2026 EPS
 
 Reconciled the reviewed Q3 filing and official October revenue; the old revenue forecast was close, but operating margin and tax assumptions were rejected. FY2026 diluted EPS downside/base/upside is 43.67/50.95/56.42; basic base 51.00. Strong cyclical earnings do not verify sustainable compounding or parent dividend capacity. Prior snapshots, models and dividend estimates are preserved as history. [Canonical dated reassessment](../../companies/2603-evergreen-marine/model/2026-11-16-q3-eps-refresh.md).
+
+## 2026-11-19 - Updated report delivery
+
+Delivered a standalone Traditional Chinese HTML report and seven-page PDF to `~/Documents/Investment/2603`, dated 2026-11-19. Financial/model cutoff remains 2026-11-16, monthly revenue through October, WCI observation 2026-11-12; added official 2026-11-18 close 257.50. No new EPS, multiple or dividend forecast. The original mirror-PDF and qualified equity-method review limits remain disclosed. Sources and model/record copies are in the dated delivery subdirectory. [Canonical bilingual report](../../companies/2603-evergreen-marine/reports/2026-11-19-research-report.md), [delivery manifest](../../companies/2603-evergreen-marine/reports/2026-11-19-delivery-manifest.json).
+
+SHA-256 verified 66 delivered files. Seven PDF pages, visual layout, HTML links, 375/768/1440px light/dark layouts, model arithmetic and bilingual decimal parity passed. Repository validation passed. All 17 committed snapshots across the two covered companies were preserved byte-for-byte; prior delivered reports remain untouched. Next research review 2026-12-11. Screen `forward-dividend-yield` was reported due, not refreshed.

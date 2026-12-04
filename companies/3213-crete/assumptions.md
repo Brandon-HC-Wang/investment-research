@@ -81,3 +81,18 @@ A-2026-001 through A-2026-007 remain Open, with prior confidence percentages unc
 ## 2026-10-30 — Selloff assumption review
 
 A-2026-001 through A-2026-007 remain Open with their prior confidence percentages and numerical inputs unchanged. MilDef Q3 supports downstream demand qualitatively, but does not verify Crete's shipment share, margins, cash or commissioning. A-2026-006's 11–13x base convention is not empirically confirmed; the new 8x/10x/12x matrix adds compression stresses, without changing EPS assumptions or asserting a correct multiple. Confirmation/rejection remains tied to Crete Q3 margin/tax/cash evidence and binding orders through FY2027. Review 2026-11-10 / 2026-11-16. [Evidence, formulas and limits](model/2026-10-30-market-selloff-review.md).
+
+## 2026-11-19 - Q3 status events and replacement Q4 assumption
+
+A-2026-001 remains Open at 60%: Q3 rugged 642.596 is real, but 2027 revenue is unverified. A-2026-002 remains Open, confidence 55% to 45%: Q3 GM 33.95% requires Q4 roughly 36.21% GM to reach the prior H2 35% at the old FY revenue 3,800; replace the current FY2026 bridge with Q4 34% base. The original H2 hypothesis is not yet conclusively rejected before Q4. A-2026-003 remains Open at 45%: Q3 tax 20.26%, 9M 25.41%; future tax explanation incomplete. A-2026-004 remains Open at 65%: the 59.316 forecast denominator is superseded by reported 9M 59.481, not assumed to be the final FY denominator. A-2026-005 remains Open, confidence 50% to 40%: Q3 CFO still negative. A-2026-006 remains Open at 50%; multiples unverified. A-2026-007 remains Open, EPS 35% / cash 30%; prior FY2026/DPS component superseded, payout not renewed.
+
+### A-2026-008 - Q4 shipment and cash bridge
+
+- Claim: October actual 298.255 plus November/December 330/330, Q4 GM 34%, opex 115, nonop 15, tax 25%, NCI 3 and shares 59.481 support FY2026 diluted EPS 12.21.
+- Status: Open. Opened: 2026-11-19. Confidence: 55% for current-year earnings; 40% for cash conversion.
+- Mechanism: Rugged deliveries and channel sales create gross profit; collections and inventory conversion fund growth.
+- Supporting evidence: Q3 rugged +62.96% YoY, 33.95% GM and October actual. Contradicting evidence: inventory keeps rising, CFO remains negative, total October revenue below base monthly requirement.
+- Confirmation: November/December near 330/330, Q4 GM near 34% and subsequent positive CFO with inventory conversion.
+- Rebuild: either month below 260, GM below 32%, tax above 28% or material dilution. Rejection of durable growth additionally requires persistent stalled rugged sales/cancellations and inventory accumulation.
+- Window: November 2026 through FY2026 filing. Model effect: EPS scenarios 10.97-13.05; base Q4 one-point GM sensitivity about 0.12 EPS.
+- History: 2026-11-19 opened. [2026-11-19 Q3 reassessment](model/2026-11-19-q3-refresh.md).

@@ -25,3 +25,7 @@ Company quality does not resolve portfolio concentration or a near-term cash nee
 The retained official query at 10:12:24 is a point-in-time observation, not the closing session. For Crete, `z="-"`; use nested `trade.z` 118.00 at 10:03:33, not zero or the bid/ask as a completed trade. Index timestamps are 10:12:05 and are not synchronized with that last trade. The daily table ends at 10/29. Sparse trading and a stale last trade prevent treating apparent resilience as defensive quality or causal evidence.
 
 Fresh source coverage and omitted checks are recorded in the [verification manifest](sources/2026-10-30-selloff-verification.json). The financial index's commented older Q3 anchors do not supply 2026 Q3 results; the stale company announcement index is not an exhaustive MOPS search. No absence of cancellations or new adverse events is asserted. This review uses no current personal position inputs and makes no transaction recommendation. [Analytical integration](model/2026-10-30-market-selloff-review.md).
+
+## 2026-11-19 - Reporting and refresh boundary
+
+The issuer Q3 PDF and October MOPS raw bytes were retrieved directly; price data ends at 2026-11-18. Financial amounts are TWD million and EPS TWD/share. The latest presentation index still lists 2025-12-16. No exhaustive adverse-event search, binding-order verification, new counterparty report, live quote or board-dividend refresh was performed. Q3 is reviewed, not annual audited. [2026-11-19 Q3 reassessment](model/2026-11-19-q3-refresh.md).

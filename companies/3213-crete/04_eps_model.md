@@ -1,5 +1,13 @@
 # EPS scenarios
 
+## Current model - 2026-11-19
+
+**Estimates:** FY2026 diluted EPS downside/base/upside **10.97 / 12.21 / 13.05**, basic **11.11 / 12.38 / 13.23**. Selected-FX/FVTPL-adjusted base **11.98** is a sensitivity, not audited normalized EPS. Lock reported 9M parent earnings 559.889 and forecast Q4 only; use diluted shares 59.481 million. Q4 base revenue 958.255, GM 34%, opex 115, nonop 15, tax 25%, NCI 3 (TWD million). This replaces the old H2-forecast FY2026 9.38 / 12.15 / 14.26.
+
+FY2027/FY2028 operating assumptions remain historical, low-confidence sensitivities; refreshing shares alone changes base EPS 13.86 / 14.53 to **13.83 / 14.49**, not an operating upgrade. Current dated inputs and full bridge: [2026-11-19 Q3 reassessment](model/2026-11-19-q3-refresh.md); [JSON](model/2026-11-19-q3-refresh.json). The old scenario-inputs.json is a dated prior model, not the current FY2026 forecast. October DPS estimates are historical and not renewed.
+
+## Historical record before 2026-11-19 / 2026-11-19 前的歷史紀錄
+
 > Current review: [2026-10-30 market selloff](model/2026-10-30-market-selloff-review.md). Use this review for the current conclusion and price comparison; older dated sections below retain their original evidence cutoff.
 
 > Current dated supplement: [2026-10-12](model/2026-10-12-dividend-enrichment.md). Older dated sections below remain historical.

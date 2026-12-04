@@ -12,3 +12,7 @@ Use ISO dates in filenames and preserve publication date, source, access date, r
 ## 2026-11-16 refresh
 
 [Source manifest](2026-11-16-q3-eps-refresh.json) records publication/access dates, official URLs, retrieval path, sections/pages, file sizes and SHA-256. It retains the complete Q3 filing, official listing, original TWSE monthly endpoint bytes and Drewry HTML. Interpretations belong in the [dated model](../model/2026-11-16-q3-eps-refresh.md).
+
+## 2026-11-19 - Report source supplement
+
+New artifacts, titles, publishers, reporting/access dates, URLs, sections and SHA-256 are recorded in the [dated manifest](2026-11-19-report-refresh.json). The [report](../reports/2026-11-19-research-report.md) states which historical evidence was reused and which facts were refreshed.

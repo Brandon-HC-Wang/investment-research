@@ -1,5 +1,13 @@
 # Investment thesis
 
+## Current thesis - 2026-11-19
+
+**Opinion:** Rugged growth and operating earnings support the niche-business case; cash conversion remains unproven. Q3 GM 33.95% triggered the prior below-34% model reassessment, without meeting the sustained-below-32% rejection test. Inventory rises and Q3 CFO remains negative despite higher earnings. Keep qualifying coverage, medium evidence confidence, low confidence in 2027/2028 sensitivities and the historical 2.95 / 5 score unchanged. FY2026 diluted cases are 10.97 / 12.21 / 13.05; the main uncertainty is shipment mix and working-capital conversion.
+
+Confirm with November/December revenue near 330/330, GM near 34%, inventory conversion and positive subsequent CFO. Rebuild on either month below 260, Q4 GM below 32%, tax above 28% or material dilution; reject the durable-growth claim if cancellations and stalled rugged deliveries coincide with persistent inventory accumulation. Review 2026-12-11 and FY2026 statements. No current dividend forecast is established. [2026-11-19 Q3 reassessment](model/2026-11-19-q3-refresh.md).
+
+## Historical record before 2026-11-19 / 2026-11-19 前的歷史紀錄
+
 > Current review: [2026-10-30 market selloff](model/2026-10-30-market-selloff-review.md). Use this review for the current conclusion and price comparison; older dated sections below retain their original evidence cutoff.
 
 > Current dated supplement: [2026-10-12](model/2026-10-12-dividend-enrichment.md). Older dated sections below remain historical.

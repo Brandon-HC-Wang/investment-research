@@ -1,0 +1,65 @@
+{
+  "as_of": "2026-11-19",
+  "sources": [
+    {
+      "title": "2026Q3 consolidated financial report",
+      "publisher": "Crete / KPMG",
+      "published": "2026-11-04",
+      "accessed": "2026-11-19",
+      "url": "https://www.crete.com.tw/rwd/1153.pdf",
+      "pages_or_section": "PDF 3-8, 12-14, 19-21",
+      "path": "sources/earnings/2026Q3-consolidated.pdf",
+      "bytes": 1067375,
+      "sha256": "bff33142c91dde01d848cf836c276309d7829197322fccd1ad639ba0aa574c3b"
+    },
+    {
+      "title": "Financial report index",
+      "publisher": "Crete",
+      "published": null,
+      "accessed": "2026-11-19",
+      "url": "https://www.crete.com.tw/rwd/t3-1.htm",
+      "pages_or_section": "2026 Q3 link",
+      "path": "sources/earnings/2026-11-19-financial-index.html",
+      "bytes": 23248,
+      "sha256": "0a425be22dea1bb63778162af999268fef03627108dc6fdef69477b8f64a8a93"
+    },
+    {
+      "title": "Investor presentation index",
+      "publisher": "Crete",
+      "published": null,
+      "accessed": "2026-11-19",
+      "url": "https://www.crete.com.tw/rwd/main11.htm",
+      "pages_or_section": "Latest visible presentation: 2025-12-16",
+      "path": "sources/conference_calls/2026-11-19-presentation-index.html",
+      "bytes": 2705,
+      "sha256": "2a84e1b7315548ef0b6bd0455e426832c1a3d3cdae8bc3055e16bf2ac28ad57e"
+    },
+    {
+      "title": "October 2026 monthly revenue, row 3213",
+      "publisher": "MOPS / issuer",
+      "published": "2026-11",
+      "accessed": "2026-11-19",
+      "url": "https://mopsov.twse.com.tw/nas/t21/otc/t21sc03_115_10_0.html",
+      "pages_or_section": "3213; original CP950 bytes",
+      "path": "sources/monthly_revenue/2026-10-mops-otc-accessed-2026-11-19.html",
+      "bytes": 398738,
+      "sha256": "a335a731577367fbc6580a256705fb3cfec3bc85943bf55e4fea00cbd14496d5"
+    },
+    {
+      "title": "November daily trading, 3213",
+      "publisher": "TPEx",
+      "published": "2026-11-18",
+      "accessed": "2026-11-19",
+      "url": "https://www.tpex.org.tw/www/zh-tw/afterTrading/tradingStock?code=3213&date=2026%2F11%2F18&response=json",
+      "pages_or_section": "115/11/18 close 114.50",
+      "path": "sources/market_data/2026-11-price-accessed-2026-11-19.json",
+      "bytes": 1610,
+      "sha256": "307ffa02ccfcccaa07c68350983b4cd91e3188de6c94c31cae003beebc762209"
+    }
+  ],
+  "limits": [
+    "No binding 2027 orders, current RODA share or completed capacity commissioning verified.",
+    "Latest investor presentation index still lists 2025-12-16.",
+    "Monthly division categories differ from financial-statement product categories."
+  ]
+}

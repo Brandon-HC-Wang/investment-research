@@ -75,3 +75,7 @@ FY25 official consolidated PDF was also re-accessed via the browser; Note 6(14),
 - **M-Q326 (primary):** MilDef Group AB, “Interim report January–September 2026,” published 2026-10-22 08:00 CEST. [Official release](https://investors.mildef.com/mfn_news/interim-report-january-september-2026/?lang=en), [issuer PDF via Nasdaq](https://attachment.news.eu.nasdaq.com/a5359b1626ecf9758a41e9e71aef024cf), [retained PDF](earnings/mildef-2026Q3-interim-report.pdf). PDF pp.2–4: period summary, order intake/backlog, German framework/call-off, free cash flow and component supply/pricing. Currency SEK million except explicitly EUR million; group figures are not Crete revenue/backlog. The framework maximum is potential value, distinct from the call-off. Crete supplier share is not established.
 
 [Verification manifest](2026-10-30-selloff-verification.json) records access, hashes, extracted market values and limitations. [Analytical integration](../model/2026-10-30-market-selloff-review.md) preserves existing EPS and dividend assumptions; no current personal position, complete order attribution or absence of cancellations is claimed.
+
+## 2026-11-19 - Report source supplement
+
+New artifacts, titles, publishers, reporting/access dates, URLs, sections and SHA-256 are recorded in the [dated manifest](2026-11-19-q3-report-refresh.json). The [report](../reports/2026-11-19-research-report.md) states which historical evidence was reused and which facts were refreshed.

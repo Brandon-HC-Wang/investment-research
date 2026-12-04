@@ -1,0 +1,354 @@
+{
+  "generated": "2026-11-19",
+  "destination": "/Users/brandon.hc.wong/Documents/Investment/2603",
+  "pdf_pages": 7,
+  "checks": {
+    "repository": "passed",
+    "model_arithmetic": "passed",
+    "bilingual_decimal_parity": "passed",
+    "html_links": "passed",
+    "pdf_visual": "passed",
+    "html_viewports": [
+      375,
+      768,
+      1440
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "historical_snapshots_unchanged": 17
+  },
+  "files": [
+    {
+      "path": "2026-11-19/01_business.md",
+      "bytes": 4889,
+      "sha256": "29ec34bdcbe01c4b2dcdd6aad2b032d3f1f1ae2f300df6d1a5726375704696b3"
+    },
+    {
+      "path": "2026-11-19/01_business.zh-TW.md",
+      "bytes": 4124,
+      "sha256": "ea73bd487687ba40efc09e5934cf13b0201e060c47f1baa66fee4dce5c1b9ebc"
+    },
+    {
+      "path": "2026-11-19/02_financials.md",
+      "bytes": 7378,
+      "sha256": "223c831a766439c70ba048b639e18ada166e3c30749b11b0c8b352f2bb59174b"
+    },
+    {
+      "path": "2026-11-19/02_financials.zh-TW.md",
+      "bytes": 6402,
+      "sha256": "d7c91cb0fc9e955923aa9f47effe8bfcf9d7c4ee58c4146960a2ae8a45c022f8"
+    },
+    {
+      "path": "2026-11-19/03_growth_drivers.md",
+      "bytes": 5558,
+      "sha256": "038cb9039ffb6b0acb222bcd171be97cd698d6b744599af127542388036ab723"
+    },
+    {
+      "path": "2026-11-19/03_growth_drivers.zh-TW.md",
+      "bytes": 5069,
+      "sha256": "f3ed0ba3073c95e05e7f9b0f5d3dfbd5c8093e67abb9c42a72edbd0508e5a979"
+    },
+    {
+      "path": "2026-11-19/04_eps_model.md",
+      "bytes": 5532,
+      "sha256": "dec59aca50c5816a8b9e69f0f211cfa2d7545d3c1a256f79b67149f1c151849e"
+    },
+    {
+      "path": "2026-11-19/04_eps_model.zh-TW.md",
+      "bytes": 4962,
+      "sha256": "d03acc685e5794f83a8d82031b274ba7b225fe3cf064011f6a810a05eb13c61c"
+    },
+    {
+      "path": "2026-11-19/05_timeline.md",
+      "bytes": 3321,
+      "sha256": "f193e77ca65f404bf142299545fd26cf87af79935ab959075fe0bdc1bafd47fa"
+    },
+    {
+      "path": "2026-11-19/05_timeline.zh-TW.md",
+      "bytes": 3109,
+      "sha256": "f97d85bd311bd514a06322cf4aacf3df41ccfdf79b5b78c414cb45d884cc9fbc"
+    },
+    {
+      "path": "2026-11-19/06_notes.md",
+      "bytes": 1717,
+      "sha256": "b0e77d5f49dcff1ef88430356a05ff2e1cb1efebbc72badaa8b9a569f6c4b0ea"
+    },
+    {
+      "path": "2026-11-19/06_notes.zh-TW.md",
+      "bytes": 1638,
+      "sha256": "cdb430eb439b91987cad85bb705b8bb19b67c0bdffc9f80379f187cdf160c9f2"
+    },
+    {
+      "path": "2026-11-19/07_open_questions.md",
+      "bytes": 6362,
+      "sha256": "cfc1c338849e451cdb325fcebe9e01244fd8c16b397c7395d3516e6a55adf051"
+    },
+    {
+      "path": "2026-11-19/07_open_questions.zh-TW.md",
+      "bytes": 5805,
+      "sha256": "64b7ce23ce97fb27186ec544c24d3c4fe97252c9cdfe2ceada375ae87c7805a9"
+    },
+    {
+      "path": "2026-11-19/08_thesis.md",
+      "bytes": 6599,
+      "sha256": "d9a6079bbd076cc398315132cc58443c6c89ae263a9fcf48247c29e23bc03eb6"
+    },
+    {
+      "path": "2026-11-19/08_thesis.zh-TW.md",
+      "bytes": 5709,
+      "sha256": "c79900634ad26383435c8a572ed89c971e63e2333f63d709c7b2525c7c398c10"
+    },
+    {
+      "path": "2026-11-19/09_valuation.md",
+      "bytes": 5097,
+      "sha256": "7a551321360bf242183e9356b53c6016d1ebe65aa0163f005bcd82bd0799b3b0"
+    },
+    {
+      "path": "2026-11-19/09_valuation.zh-TW.md",
+      "bytes": 4520,
+      "sha256": "5341747a01f2f080fdb7e8178c44b5fe05ccabad6b573f5dc425385bc7e23f67"
+    },
+    {
+      "path": "2026-11-19/assumptions.md",
+      "bytes": 6838,
+      "sha256": "5bfabba6f17a78843c4a13dea6e0161085c722b58aa1cc5abbefcf18b7b9294a"
+    },
+    {
+      "path": "2026-11-19/assumptions.zh-TW.md",
+      "bytes": 6223,
+      "sha256": "50f27022686363f6cba3c0ea3e627e9d67a738a50e5dd7f674c5fa431c19bc3d"
+    },
+    {
+      "path": "2026-11-19/history/2026-10-12-dividend-enrichment.md",
+      "bytes": 656,
+      "sha256": "903d8332c836c214bb6f2a56d2219f5eb5e66f28ca4d6a55fa5f680a3acfd674"
+    },
+    {
+      "path": "2026-11-19/history/2026-10-12-dividend-enrichment.zh-TW.md",
+      "bytes": 601,
+      "sha256": "67859710a0d802e0af8975586fdc3ffedb488ce553f941dde670085e5c903f13"
+    },
+    {
+      "path": "2026-11-19/history/2026-11-16-q3-refresh.md",
+      "bytes": 963,
+      "sha256": "32e145b7232af6127ea6a4a0b4638cd7f40bcc266ed10449f472875a758d3e7b"
+    },
+    {
+      "path": "2026-11-19/history/2026-11-16-q3-refresh.zh-TW.md",
+      "bytes": 885,
+      "sha256": "ba435a8acb4f232f95923d128948f0a3fe94390ba2ce4451feae64a028b99114"
+    },
+    {
+      "path": "2026-11-19/history/2026Q2.md",
+      "bytes": 1478,
+      "sha256": "3e25d0de5d2b21d5d4434cea5ddd74bb29a19c1d7b66097a6dddfa02d6cd49b0"
+    },
+    {
+      "path": "2026-11-19/history/2026Q2.zh-TW.md",
+      "bytes": 1458,
+      "sha256": "2af2cd17b796c63bbf8df3eb836e6bb9c7151cbb66a300c84043b362e956f238"
+    },
+    {
+      "path": "2026-11-19/history/README.md",
+      "bytes": 369,
+      "sha256": "d2d79d46ed2f138d6db8d863fafbdce8f832f97effc307a430f60a8b9a567637"
+    },
+    {
+      "path": "2026-11-19/history/README.zh-TW.md",
+      "bytes": 472,
+      "sha256": "011086d797c8c48d77be3fc0516ecf2f6bf50ed73e1797200144e738d01f683f"
+    },
+    {
+      "path": "2026-11-19/layout-validation.json",
+      "bytes": 1601,
+      "sha256": "1b93815e3ac1463852a17db2881bdb0aedaf4b2b1bdc773d4304b0d39db460e5"
+    },
+    {
+      "path": "2026-11-19/meta.yaml",
+      "bytes": 700,
+      "sha256": "2b19be973d55c42ac59ef923e5a230b73000c48f007f3ed4f602434dc5091cca"
+    },
+    {
+      "path": "2026-11-19/model/2026-10-12-dividend-enrichment.json",
+      "bytes": 11451,
+      "sha256": "2fa0b15607069c9cd04ffa74fb4e94e38c0b31cb206c70858021806caa0ea769"
+    },
+    {
+      "path": "2026-11-19/model/2026-10-12-dividend-enrichment.md",
+      "bytes": 7882,
+      "sha256": "b976da2af54c1b8d843340202db3bd1b260f568d9aff3860cbf48f0f2b152470"
+    },
+    {
+      "path": "2026-11-19/model/2026-10-12-dividend-enrichment.zh-TW.md",
+      "bytes": 7076,
+      "sha256": "01ffda84be75ae50a791a95c3c1a60b9d89f2617a253fed4637188ea4bc724e5"
+    },
+    {
+      "path": "2026-11-19/model/2026-11-16-q3-eps-refresh.json",
+      "bytes": 8200,
+      "sha256": "b0fe93487ed60c5b71f03794b1438c89e866953883289cbef87453490608d589"
+    },
+    {
+      "path": "2026-11-19/model/2026-11-16-q3-eps-refresh.md",
+      "bytes": 13320,
+      "sha256": "ff448c531cf29ba4db2d8c9a914e6a028521dc6b9c08fbda3d13e2c0947ef415"
+    },
+    {
+      "path": "2026-11-19/model/2026-11-16-q3-eps-refresh.zh-TW.md",
+      "bytes": 11658,
+      "sha256": "f9e9a49cf82957ca9587530514e5db52dbe5b33b69630e4c8e73b745609fc8e5"
+    },
+    {
+      "path": "2026-11-19/reports/2026-11-19-research-report.md",
+      "bytes": 16166,
+      "sha256": "15b72abaad7a3049719a4601e42229e6e4404e4020a101bec2993720c4963d8d"
+    },
+    {
+      "path": "2026-11-19/reports/2026-11-19-research-report.zh-TW.md",
+      "bytes": 14575,
+      "sha256": "038d8a35dc51049bf6951efe0b880946dcb9d037a6f88915ab4b801bf82307ba"
+    },
+    {
+      "path": "2026-11-19/research-report.md",
+      "bytes": 16118,
+      "sha256": "33f790b4741a2b8708b9633816e55be47a5e214d010928894eb6e70b47ea2d1c"
+    },
+    {
+      "path": "2026-11-19/research-report.zh-TW.md",
+      "bytes": 14527,
+      "sha256": "52ba83f170916eacd0b9b3e69b8ce0c4ffa7b307f0c006be38b6d152a79dd0b5"
+    },
+    {
+      "path": "2026-11-19/research.yaml",
+      "bytes": 529,
+      "sha256": "3d38425aae69ac34628e89bb87c994fabc90a198915706ae301b699a135c1315"
+    },
+    {
+      "path": "2026-11-19/sources/2026-10-12-dividend-enrichment.json",
+      "bytes": 2674,
+      "sha256": "1e8bc2669b3609133c9c877755accc2785c13faaf34ab186f0fa047d02b4de5a"
+    },
+    {
+      "path": "2026-11-19/sources/2026-11-16-q3-eps-refresh.json",
+      "bytes": 2916,
+      "sha256": "9ae60228a716c41d134a899035e499d3ee99fdc4ee3d360380b28dbcbd50e514"
+    },
+    {
+      "path": "2026-11-19/sources/2026-11-19-report-refresh.json",
+      "bytes": 740,
+      "sha256": "b35d71d4ea10b63f8ff727d7cd8fdb75a38189506311465c3f4a87c484ad1d5b"
+    },
+    {
+      "path": "2026-11-19/sources/README.md",
+      "bytes": 1274,
+      "sha256": "d0cccc94d9b4117fdab232466bcd13b1767668c915523dffe563b4797714ad62"
+    },
+    {
+      "path": "2026-11-19/sources/README.zh-TW.md",
+      "bytes": 1257,
+      "sha256": "e5bdc3750fb066130c9d3f44f976413b41211ced17008d3563dacd5353b7badd"
+    },
+    {
+      "path": "2026-11-19/sources/conference_calls/2026-04-16-evergreen-marine-asia-bond-offering-circular.pdf",
+      "bytes": 4902904,
+      "sha256": "d1fec212b0d448f8f588f8734834107465424e3f4e046e046dcc18a1d7349aea"
+    },
+    {
+      "path": "2026-11-19/sources/conference_calls/README.md",
+      "bytes": 535,
+      "sha256": "77621bd5ee35e22090c17e3b026eb1edaf4193ccd646d1aa66b2fea76d4e5e18"
+    },
+    {
+      "path": "2026-11-19/sources/conference_calls/README.zh-TW.md",
+      "bytes": 624,
+      "sha256": "1b3e131c99dce2af0c5e1da188e20c46540f67e80a868aa73c56468707080f62"
+    },
+    {
+      "path": "2026-11-19/sources/earnings/2024FY-parent-only.pdf",
+      "bytes": 4592999,
+      "sha256": "515ba0885dd025f412c693ed39a8ba2c77eac126308138ad2c4a6f4a99e31612"
+    },
+    {
+      "path": "2026-11-19/sources/earnings/2025-evergreen-consolidated-financial-report-en.pdf",
+      "bytes": 1644913,
+      "sha256": "4ea1862ec2b2ca291626371adb3d5d1757a04d9c58d8c716263d0387eda712f5"
+    },
+    {
+      "path": "2026-11-19/sources/earnings/2025FY-parent-only.pdf",
+      "bytes": 4610081,
+      "sha256": "fddaae9d70583f0631fa37f862e3fa30a9f71cf546ed08da6679fc306bc13bab"
+    },
+    {
+      "path": "2026-11-19/sources/earnings/2026-11-16-twse-q3-listing.html",
+      "bytes": 3647,
+      "sha256": "7b83f0110591432bcc148f36fac2132340a61226cfa6625b2e1baaefd3588453"
+    },
+    {
+      "path": "2026-11-19/sources/earnings/2026Q2-evergreen-consolidated-financial-report.pdf",
+      "bytes": 2372875,
+      "sha256": "7385bff5a64459aee0e88d97cc2d4f95f1c610ad3e0c78d95f19cc5ee852a802"
+    },
+    {
+      "path": "2026-11-19/sources/earnings/2026Q3-evergreen-consolidated-financial-report.pdf",
+      "bytes": 3534539,
+      "sha256": "a0ed429113d1a0a2cac2d21476b92c6755d8d2a637850dd30f1015309743032b"
+    },
+    {
+      "path": "2026-11-19/sources/earnings/README.md",
+      "bytes": 537,
+      "sha256": "c2196a00cf03378f4b1477173e626652310bfbad0bcff290109807d1076c0859"
+    },
+    {
+      "path": "2026-11-19/sources/earnings/README.zh-TW.md",
+      "bytes": 613,
+      "sha256": "7a46eb7b79652e3169b65129553438469aa9254e2a011925b76527348ebde8e3"
+    },
+    {
+      "path": "2026-11-19/sources/market_data/2026-11-price-accessed-2026-11-19.json",
+      "bytes": 2139,
+      "sha256": "739d3aa01625f8885c4aea0d1a6d54108a8bbfa32197e4ffd8c1d86cc2ae37f4"
+    },
+    {
+      "path": "2026-11-19/sources/monthly_revenue/2026-11-16-twse-monthly-revenue.json",
+      "bytes": 607548,
+      "sha256": "6be6ceb15a3889951c3775be1c5d3a7dbef12d010955a92c17df814274273c88"
+    },
+    {
+      "path": "2026-11-19/sources/monthly_revenue/README.md",
+      "bytes": 414,
+      "sha256": "5936ed924f52ef437afd5bbe0ec0bdf816079e70449faaef8b567778a6056639"
+    },
+    {
+      "path": "2026-11-19/sources/monthly_revenue/README.zh-TW.md",
+      "bytes": 456,
+      "sha256": "94ad5964abb72a21d7af0bd6ee5132cf304a026ac1d3911584174a86b518e7b0"
+    },
+    {
+      "path": "2026-11-19/sources/news/2026-11-12-drewry-wci.html",
+      "bytes": 112135,
+      "sha256": "cfb1f0a366edaedc9f103a076e6fd6d5d52713ae1836e81905aaa854b2569394"
+    },
+    {
+      "path": "2026-11-19/sources/news/README.md",
+      "bytes": 260,
+      "sha256": "57c6cadf82580bb89567e839e84abb3b33cfdf14ff78033274ccdd97166447b8"
+    },
+    {
+      "path": "2026-11-19/sources/news/README.zh-TW.md",
+      "bytes": 385,
+      "sha256": "ddd640fc5eff988faef3378889e734afd8ae874d9ea52c35e22d57ba31fd397b"
+    },
+    {
+      "path": "長榮研究報告_2026-11-19.html",
+      "bytes": 25119,
+      "sha256": "0c7eb231264e778f14b1d0c9be711e0c190b15908e592a14cf2afc17bad03d49"
+    },
+    {
+      "path": "長榮研究報告_2026-11-19.pdf",
+      "bytes": 1353954,
+      "sha256": "98c4765d35b44b7779b7f7e2784a70e7cd1031153e72498d12213d8efdc98485"
+    }
+  ]
+}

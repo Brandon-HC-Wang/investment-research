@@ -28,3 +28,7 @@ Retained FY2019 parent-only, FY2020–FY2023 consolidated statements and the 202
 ## 2026-10-30 — Intraday market selloff and counterparty review
 
 Retained a 10:12 official index snapshot and Crete's 10:03:33 last trade 118.00, separately from the completed 10/29 close 118.00 (-3.67%). Rechecked H1 PDF, September MOPS amounts and company indexes; added MilDef Q3 demand and supply-chain evidence. Preserved EPS/dividend cases and confidence, added an 8x/10x/12x valuation stress matrix and emphasized cash/margin verification. Next reviews remain 2026-11-10 / 2026-11-16. [Review](model/2026-10-30-market-selloff-review.md).
+
+## 2026-11-19 - Q3 evidence and report refresh
+
+2026-11-04 reviewed filing: Q3 basic/diluted EPS 3.93/3.88, 9M 9.54/9.41. Rebuilt FY2026 diluted EPS to 10.97/12.21/13.05; 9M CFO -426.022 and GM 33.95% keep cash/margin tests active. October sales 298.255; TPEx 2026-11-18 close 114.50. Next review 2026-12-11. [2026-11-19 Q3 reassessment](model/2026-11-19-q3-refresh.md).

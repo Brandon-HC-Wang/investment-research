@@ -40,3 +40,7 @@ Append-only record; corrections receive new entries.
 - 2026-11-12: Q3 report approved/reviewed; basic/diluted EPS 21.53/21.51, 9M 32.77/32.74. WCI USD4,305/FEU, down 2% weekly.
 - 2026-11-16: Replaced forecast Q3 with actual, revised Q4, raised FY2026 diluted base to 50.95 (43.67-56.42 scenarios); rejected A-2026-001 margin test, opened tax/reconciliation questions. Prior 2027 DPS projection not renewed. [Dated record](model/2026-11-16-q3-eps-refresh.md).
 - Next gate: November revenue, review 2026-12-11; then December revenue and FY2026 financial statements.
+
+## 2026-11-19 - Report edition
+
+Added full report and 2026-11-18 official close 257.50. FY2026 diluted EPS cases 43.67/50.95/56.42 unchanged; dividend not renewed. [Report](reports/2026-11-19-research-report.md).

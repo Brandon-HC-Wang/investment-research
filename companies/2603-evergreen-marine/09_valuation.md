@@ -53,3 +53,7 @@ Vessel market values, maintenance capex, and route-level economics are incomplet
 ## 2026-10-12 — Eight-company dividend enrichment
 
 Use the normalized EPS and share bridge in [dated EPS/dividend/cash supplement](model/2026-10-12-dividend-enrichment.md) for current forward comparisons; earlier dated valuations remain historical. FY2026E normalized diluted EPS 36.65; FY2027E/FY2028E 26.48/26.93. Estimated 2027 ordinary cash DPS 11.27-18.33, point 17.97, downside 0.00. Preserve the sector method and cyclical/recognition discount; do not capitalize selected gains or treat the cash estimate as a valuation floor. No new target price is adopted.
+
+## 2026-11-19 - Completed-session quote reference
+
+Official TWSE 2026-11-18 close 257.50 gives P/B 0.916x on book 281.15 and P/E 5.05x on unchanged FY2026 diluted base 50.95. Provisional mid-cycle 22-28 implies 9.20-11.70x; it remains unverified. No new target, multiple, earnings or dividend forecast. [Report](reports/2026-11-19-research-report.md), [price source](sources/market_data/2026-11-price-accessed-2026-11-19.json). Financial model cutoff remains 2026-11-16.

@@ -1,5 +1,13 @@
 # Valuation
 
+## Current interpretation - 2026-11-19
+
+TPEx 2026-11-18 close 114.50 is a completed-session reference, not a live quote. P/E on FY2026 base 12.21 is 9.38x; FY2027 historical-operating base 13.83 gives 8.28x, while its operating downside 7.99 gives 14.33x. At assumed 8x / 10x / 12x and the existing 10% one-year discount convention, FY2027 base conditional values are 100.55 / 125.69 / 150.83. Multiples are analyst sensitivities, not verified peer bands or targets. The old 140-165 band depends on 11-13x and the prior denominator; it is historical, not a floor.
+
+No financial-asset allowance or interim dividend is separately added to total-earnings P/E. Cash and liquid assets face inventory, tax and funding claims. Prior DPS 7.93-9.15 is not renewed by this review; no forward-yield floor is established. [2026-11-19 Q3 reassessment](model/2026-11-19-q3-refresh.md).
+
+## Historical record before 2026-11-19 / 2026-11-19 前的歷史紀錄
+
 > Current review: [2026-10-30 market selloff](model/2026-10-30-market-selloff-review.md). Use this review for the current conclusion and price comparison; older dated sections below retain their original evidence cutoff.
 
 > Current dated supplement: [2026-10-12](model/2026-10-12-dividend-enrichment.md). Older dated sections below remain historical.

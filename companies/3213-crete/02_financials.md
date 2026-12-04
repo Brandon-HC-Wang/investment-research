@@ -1,5 +1,13 @@
 # Financials and earnings quality
 
+## Current assessment - 2026-11-19
+
+**Facts:** Q3 / 9M revenue TWD1,109.499 / 2,845.507 million; parent profit 230.350 / 559.889; basic EPS 3.93 / 9.54; diluted EPS 3.88 / 9.41. Q3 GM 33.95%, operating margin 23.95%, tax 20.26%; 9M tax 25.41%. Q3 rugged revenue 642.596 (+62.96% YoY), Europe 522.892. 9M CFO -426.022; derived Q3 CFO -52.445; inventory 1,941.434, up 182.505 from June. Cash 971.941, term deposits 170.900, money funds 205.246; these do not establish distributable surplus. October revenue 298.255, YTD 3,143.762. All monetary amounts TWD million except per-share figures.
+
+9M FX / FVTPL gains 14.179 / 4.189 enter profit; FVOCI equity-disposal transfer 258.346 does not. Q3 inventory write-down 14.898 remains a normal operating cost. Q3 financial revenue exceeds the monthly sum by 0.369, while 9M cumulative revenue now matches; original H1 allocation cause remains unresolved. Latest 9M and Q3 parent/tax arithmetic differs from the prior H1 filing by 0.001; use the latest 9M total for forecasts, preserve earlier reported numbers. [2026-11-19 Q3 reassessment](model/2026-11-19-q3-refresh.md).
+
+## Historical record before 2026-11-19 / 2026-11-19 前的歷史紀錄
+
 As of 2026-10-12; TWD million except EPS in TWD/share. Reported consolidated figures, [FY25 and H126](sources/README.md).
 
 | Metric / 指標 | 2024 FY | 2025 FY | 2025 H1 | 2026 H1 |

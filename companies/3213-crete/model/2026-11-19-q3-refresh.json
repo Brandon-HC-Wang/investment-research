@@ -1,0 +1,270 @@
+{
+  "as_of": "2026-11-19",
+  "currency": "TWD",
+  "amount_unit": "million",
+  "share_unit": "million",
+  "basic_shares": 58.685,
+  "diluted_shares": 59.481,
+  "actual_9m": {
+    "revenue": 2845.507,
+    "gross_profit": 999.235,
+    "operating_profit": 710.874,
+    "nonop": 62.023,
+    "pretax": 772.897,
+    "tax": 196.403,
+    "parent_net": 559.889,
+    "basic_eps": 9.54,
+    "diluted_eps": 9.41
+  },
+  "scenarios": [
+    {
+      "scenario": "downside",
+      "october_revenue_actual": 298.255,
+      "november_revenue_estimate": 260,
+      "december_revenue_estimate": 240,
+      "q4_revenue": 798.255,
+      "q4_gross_margin": 0.31,
+      "q4_opex": 115,
+      "q4_nonop": 0,
+      "q4_tax_rate": 0.28,
+      "q4_nci": 3,
+      "q4_gross_profit": 247.45905,
+      "q4_operating_profit": 132.45905,
+      "q4_pretax": 132.45905,
+      "q4_parent_net": 92.370516,
+      "fy_revenue": 3643.762,
+      "fy_parent_net": 652.259516,
+      "fy_basic_eps": 11.114586623498338,
+      "fy_diluted_eps": 10.965846505606832,
+      "selected_gain_adjusted_eps": 10.734243136463745
+    },
+    {
+      "scenario": "base",
+      "october_revenue_actual": 298.255,
+      "november_revenue_estimate": 330,
+      "december_revenue_estimate": 330,
+      "q4_revenue": 958.255,
+      "q4_gross_margin": 0.34,
+      "q4_opex": 115,
+      "q4_nonop": 15,
+      "q4_tax_rate": 0.25,
+      "q4_nci": 3,
+      "q4_gross_profit": 325.80670000000003,
+      "q4_operating_profit": 210.80670000000003,
+      "q4_pretax": 225.80670000000003,
+      "q4_parent_net": 166.355025,
+      "fy_revenue": 3803.762,
+      "fy_parent_net": 726.244025,
+      "fy_basic_eps": 12.375292238221009,
+      "fy_diluted_eps": 12.209680822447503,
+      "selected_gain_adjusted_eps": 11.978077453304417
+    },
+    {
+      "scenario": "upside",
+      "october_revenue_actual": 298.255,
+      "november_revenue_estimate": 380,
+      "december_revenue_estimate": 400,
+      "q4_revenue": 1078.255,
+      "q4_gross_margin": 0.36,
+      "q4_opex": 120,
+      "q4_nonop": 18,
+      "q4_tax_rate": 0.23,
+      "q4_nci": 4,
+      "q4_gross_profit": 388.1718,
+      "q4_operating_profit": 268.1718,
+      "q4_pretax": 286.1718,
+      "q4_parent_net": 216.35228600000002,
+      "fy_revenue": 3923.762,
+      "fy_parent_net": 776.2412860000001,
+      "fy_basic_eps": 13.22725204055551,
+      "fy_diluted_eps": 13.05023933693112,
+      "selected_gain_adjusted_eps": 12.818635967788035
+    }
+  ],
+  "future_sensitivities": [
+    {
+      "year": 2027,
+      "scenario": "downside",
+      "revenue": 3480,
+      "segment_revenue": [
+        2000,
+        1400,
+        80
+      ],
+      "gross_margin": 0.32,
+      "opex": 420,
+      "nonop": 0,
+      "tax_rate": 0.28,
+      "nci": 24,
+      "parent_net": 475.39200000000005,
+      "diluted_shares": 59.481,
+      "diluted_eps": 7.9923336863872505,
+      "prior_diluted_eps": 8.014566053004248,
+      "status": "Historical operating assumptions retained; denominator refreshed only; low confidence"
+    },
+    {
+      "year": 2027,
+      "scenario": "base",
+      "revenue": 4300,
+      "segment_revenue": [
+        2700,
+        1510,
+        90
+      ],
+      "gross_margin": 0.355,
+      "opex": 440,
+      "nonop": 50,
+      "tax_rate": 0.25,
+      "nci": 30,
+      "parent_net": 822.375,
+      "diluted_shares": 59.481,
+      "diluted_eps": 13.82584354667877,
+      "prior_diluted_eps": 13.864303054825005,
+      "status": "Historical operating assumptions retained; denominator refreshed only; low confidence"
+    },
+    {
+      "year": 2027,
+      "scenario": "upside",
+      "revenue": 4900,
+      "segment_revenue": [
+        3250,
+        1560,
+        90
+      ],
+      "gross_margin": 0.37,
+      "opex": 470,
+      "nonop": 60,
+      "tax_rate": 0.23,
+      "nci": 35,
+      "parent_net": 1045.31,
+      "diluted_shares": 59.481,
+      "diluted_eps": 17.573847110842117,
+      "prior_diluted_eps": 17.622732483646907,
+      "status": "Historical operating assumptions retained; denominator refreshed only; low confidence"
+    },
+    {
+      "year": 2028,
+      "scenario": "downside",
+      "revenue": 3400,
+      "segment_revenue": [
+        1930,
+        1390,
+        80
+      ],
+      "gross_margin": 0.31,
+      "opex": 425,
+      "nonop": 0,
+      "tax_rate": 0.28,
+      "nci": 24,
+      "parent_net": 428.88,
+      "diluted_shares": 59.481,
+      "diluted_eps": 7.21036969788672,
+      "prior_diluted_eps": 7.230426866275541,
+      "status": "Historical operating assumptions retained; denominator refreshed only; low confidence"
+    },
+    {
+      "year": 2028,
+      "scenario": "base",
+      "revenue": 4620,
+      "segment_revenue": [
+        2970,
+        1555,
+        95
+      ],
+      "gross_margin": 0.35,
+      "opex": 475,
+      "nonop": 50,
+      "tax_rate": 0.25,
+      "nci": 32,
+      "parent_net": 862.0,
+      "diluted_shares": 59.481,
+      "diluted_eps": 14.492022662699013,
+      "prior_diluted_eps": 14.53233528896082,
+      "status": "Historical operating assumptions retained; denominator refreshed only; low confidence"
+    },
+    {
+      "year": 2028,
+      "scenario": "upside",
+      "revenue": 5500,
+      "segment_revenue": [
+        3800,
+        1600,
+        100
+      ],
+      "gross_margin": 0.37,
+      "opex": 525,
+      "nonop": 60,
+      "tax_rate": 0.23,
+      "nci": 40,
+      "parent_net": 1168.9,
+      "diluted_shares": 59.481,
+      "diluted_eps": 19.65165346917503,
+      "prior_diluted_eps": 19.7063186998449,
+      "status": "Historical operating assumptions retained; denominator refreshed only; low confidence"
+    }
+  ],
+  "normalization": {
+    "pretax_fx": 14.179,
+    "pretax_fvtpl": 4.189,
+    "assumed_marginal_tax": 0.25,
+    "nci": "unchanged",
+    "eps_adjustment": 0.23160336914308774,
+    "fvoci_equity_disposal_transfer_excluded_from_eps": 258.346
+  },
+  "limits": [
+    "Q4 analyst estimates, not company guidance or consensus.",
+    "Do not add rounded EPS. Full-year denominator is a forecast convention anchored to reported 9M shares.",
+    "Ordinary inventory charges remain in EPS. Selected-gain adjustment is not fully normalized recurring EPS.",
+    "Future operating assumptions are not validated by Q3. Old dividend budgets not renewed."
+  ],
+  "reported_q2_rugged_revenue": 659.77,
+  "q3_rugged_qoq_pct": -2.6030283280537136,
+  "valuation": {
+    "price": 114.5,
+    "price_date": "2026-11-18",
+    "discount_divisor": 1.1,
+    "multiples": [
+      8,
+      10,
+      12
+    ],
+    "scenarios": [
+      {
+        "case": "operating_downside",
+        "parent_profit": 475.392,
+        "diluted_eps": 7.99233368638725,
+        "values": [
+          58.12606317372545,
+          72.65757896715681,
+          87.18909476058818
+        ]
+      },
+      {
+        "case": "combined_stress",
+        "parent_profit": 622.2,
+        "diluted_eps": 10.460483179502699,
+        "values": [
+          76.07624130547417,
+          95.09530163184272,
+          114.11436195821125
+        ]
+      },
+      {
+        "case": "retained_base",
+        "parent_profit": 822.375,
+        "diluted_eps": 13.82584354667877,
+        "values": [
+          100.55158943039105,
+          125.68948678798883,
+          150.8273841455866
+        ]
+      }
+    ]
+  },
+  "q4_base_sensitivities": {
+    "gm_minus_1pp_eps": -0.12082702879911232,
+    "revenue_minus_100_fixed_margin_eps": -0.4287083270287991,
+    "tax_plus_5pp_eps": -0.1898141423311646,
+    "opex_plus_10_eps": -0.12609068442023502
+  }
+}

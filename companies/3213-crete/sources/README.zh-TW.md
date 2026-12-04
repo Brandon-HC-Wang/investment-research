@@ -75,3 +75,7 @@
 - **M-Q326（第一手）：** MilDef Group AB，《Interim report January–September 2026》，2026-10-22 08:00 CEST 發布。[官方公告](https://investors.mildef.com/mfn_news/interim-report-january-september-2026/?lang=en)、[Nasdaq 發布者 PDF](https://attachment.news.eu.nasdaq.com/a5359b1626ecf9758a41e9e71aef024cf)、[留存 PDF](earnings/mildef-2026Q3-interim-report.pdf)。PDF pp.2–4：期間摘要、接單／在手訂單、德國框架／具體訂單、自由現金流與零件供應／價格。貨幣 SEK million，明確標示部分為 EUR million；集團數字不是茂訊營收／訂單。框架上限屬潛在金額，與具體訂單不同。未確認茂訊供貨占比。
 
 [驗證清單](2026-10-30-selloff-verification.json)記錄存取、雜湊、擷取市場值及界線。[分析整合](../model/2026-10-30-market-selloff-review.md)保留既有 EPS 與股利假設；不宣稱目前個人持倉、完整訂單歸屬或沒有取消訂單。
+
+## 2026-11-19 - 報告來源補充
+
+新檔案、標題、出版者、報導／存取日期、URL、章節及 SHA-256 列於[具日期清單](2026-11-19-q3-report-refresh.json)。[報告](../reports/2026-11-19-research-report.md) 區分沿用歷史證據與本次更新事實。

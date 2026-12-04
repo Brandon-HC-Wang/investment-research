@@ -13,3 +13,7 @@
 ## 2026-11-16 — Forecast discipline
 
 The old revenue forecast was close but margin and tax were wrong. Preserve this error: matching revenue did not validate the EPS model. Q3 operating margin 35.35% and tax 12.40% defeated the prior 25%/20% assumptions. WCI is a directional input, not Evergreen's revenue rate. See the [current bridge](model/2026-11-16-q3-eps-refresh.md).
+
+## 2026-11-19 - Report generation boundary
+
+Prepared a new full research reading edition with financial/model cutoff 2026-11-16 and official close through 2026-11-18. No comprehensive new freight, filing, fleet or routing review; prior PDF-origin and qualified-review limits remain. [Report](reports/2026-11-19-research-report.md).

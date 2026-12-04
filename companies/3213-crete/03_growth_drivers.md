@@ -1,5 +1,13 @@
 # Growth drivers and visibility
 
+## Current assessment - 2026-11-19
+
+Q3 rugged product revenue +62.96% YoY / -2.60% QoQ: growth is real, sequential acceleration is not established. October system/channel sales 190.259 / 107.996 (TWD million); total 298.255, -15.60% MoM / +98.32% YoY as displayed by MOPS. System sales are +0.72% MoM while the channel falls 34.35%; the total decline is not evidence of rugged-order cancellation. Monthly divisions are not financial product categories.
+
+Base Q4 revenue is 958.255 (October actual plus November/December 330/330); full-year 3,803.762. To meet the old 3,800 revenue case, November/December must average 328.119. Binding 2027 orders, commissioning and program cancellation terms remain missing; modernization, platform refresh and mining are mechanisms to test, not guaranteed replacements. [2026-11-19 Q3 reassessment](model/2026-11-19-q3-refresh.md).
+
+## Historical record before 2026-11-19 / 2026-11-19 前的歷史紀錄
+
 2026-10-12; sources [IR25, AR25, H126, REV](sources/README.md).
 
 ## Causal drivers

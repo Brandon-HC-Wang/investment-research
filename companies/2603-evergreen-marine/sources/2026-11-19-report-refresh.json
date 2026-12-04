@@ -1,0 +1,17 @@
+{
+  "as_of": "2026-11-19",
+  "financial_model_cutoff": "2026-11-16",
+  "source": {
+    "title": "November daily trading, 2603",
+    "publisher": "TWSE",
+    "published": "2026-11-18",
+    "accessed": "2026-11-19",
+    "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261118&stockNo=2603",
+    "path": "sources/market_data/2026-11-price-accessed-2026-11-19.json",
+    "sha256": "739d3aa01625f8885c4aea0d1a6d54108a8bbfa32197e4ffd8c1d86cc2ae37f4"
+  },
+  "limits": [
+    "Financials and WCI evidence reused from the 2026-11-16 canonical review; no comprehensive new filing, fleet, routing or freight-index refresh.",
+    "Retained Q3 PDF came from a mirror; full official PDF byte parity remains unverified."
+  ]
+}
